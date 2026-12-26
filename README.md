@@ -509,23 +509,51 @@ freezes them), a firing's output is linear in its normalized source residual:
   `C M / s_ln1`, so operators compose along chains of value edges, as MLP
   operators do.
 
+**One trace per downstream signal** (`per_signal=True`, the default). Stacking all
+readers makes the traced space wide: each reader adds its own few directions, and
+along value chains `M` soon fills the head's OV rank. So the steps above run once
+for each *signal* the firing serves. A signal is where tracing starts: one side of
+one head firing (`("d" | "s", layer, head, dest, src)`, its selected singular
+vectors) or the objective (`("root", ...)`, one direction).
+- `W_S` holds what `S` reads from the firing, directly or through MLPs and other
+  firings' values. Several paths to `S` are *summed* in the coordinates of `S`,
+  never stacked, so `rank W_S <= dim S` at any depth.
+- `B_S = C M_S / s_ln1`, with `M_S = A W_V W_O W_S^T`, spans the inputs at `s` that
+  produce the part of the output that `S` reads. Components are selected for `S`
+  alone and are traced further only through `B_S`.
+- Each value edge has `for_signal` (`S`); two nodes can be joined by one value edge
+  per signal. MLPs read by a firing for `S` are nodes with the reader path
+  `(S, ("v", *firing))`.
+- The query and key inputs of a firing are traced once: they explain its attention,
+  which is the same for every signal.
+
+`per_signal=False` stacks the readers (0.5.0). In both variants a value edge stores
+its traced signal `B (B^T B)^+ B^T o` (`signal`, raw residual, whatever `signals=`
+is): the part of the upstream output `o` that is read.
+
 **Schedule and flow.** Value tracing runs in the same global, layer-ordered
 schedule as `min_flow`, so every reader of a firing is known when it is
 traced. Every node gets a root `flow`. A firing passes `flow_share` (default
 0.5) of its flow to its value inputs and the rest to its query/key inputs:
 it needs both its attention and its value. With `min_flow`, firings below the
-threshold are not traced on any side.
+threshold are not traced on any side. With `per_signal`, a signal is
+value-traced if its own flow through the firing reaches `min_flow`; the flow of
+the others goes to the query/key inputs.
 
 **Options** (`ValueInputOptions`):
+- `per_signal` (True): one value trace per downstream signal (above);
 - `tau` (0): selected inputs with a smaller share keep their edge
   (`child_decision="pruned"`) but are not traced further;
 - `recurse` (True): False adds one level of value inputs only;
 - `bos_leaf` (False): do not value-trace firings that read position 0, and do
   not follow value inputs that are heads reading position 0;
-- `max_traces` (20000): cap on value-traced firings.
+- `max_traces` (20000): cap on value traces ((firing, signal) pairs with
+  `per_signal`, else firings).
 
 **Graph contents.** Value-traced firings have `G.nodes[n]["value_trace"]`
-(`R_value`: the unexplained fraction, `n_selected`, `n_readers`, `rank` of the
+(with `per_signal`: `n_signals` served, `n_signals_traced`, and `signals`, one
+record each with `signal`, `flow`, `rank`, `R_value` (the unexplained fraction)
+and `n_selected`; stacked: `R_value`, `n_selected`, `n_readers`, `rank` of the
 stacked reader operator). `G.graph["value_inputs"]` counts the traced firings
 and the value edges. Without MLP expansion, MLP value inputs are 4-tuple
 leaves. With MLP expansion, value inputs need `mode="path_summed"`.

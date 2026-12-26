@@ -2,6 +2,28 @@
 
 All notable changes to `accpp-tracer` are documented here.
 
+## [Unreleased] (branch `narrow-value-signals`)
+
+### Changed
+
+- **Value inputs are traced once per downstream signal**
+  (`ValueInputOptions.per_signal`, default `True`), not once for all of a
+  firing's readers stacked. A signal is one side of one head firing or the
+  objective; the operators of all paths to it are summed in its coordinates, so
+  a traced value signal never has more dimensions than the signal it serves.
+  Value edges carry `for_signal`, and `value_trace` lists its signals.
+  **Default graphs change**; `per_signal=False` gives the 0.5.0 graphs.
+- `combine_prompt_graphs` keeps value edges of different signals apart;
+  `circuit_to_html` names an edge's signal.
+
+### Added
+
+- Value edges always store their traced signal, the projection
+  `B (B^T B)^+ B^T o` of the upstream output on what is read (`signal`).
+- `tests/test_value_signals.py`: ranks, the operators against an independent
+  path-by-path propagation, removal of the selected signals, a golden graph.
+  `tests/test_value.py` now tests the stacked variant.
+
 ## [0.5.0] - 2026-10-21
 
 ### Changed

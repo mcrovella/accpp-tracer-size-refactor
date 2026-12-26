@@ -47,6 +47,8 @@ def _reader_text(step) -> str:
     if step[0] in ("d", "s"):
         side = "query" if step[0] == "d" else "key"
         return f"L{step[1]}H{step[2]} ({side})"
+    if step[0] == "v":
+        return f"L{step[1]}H{step[2]} (value)"
     if step[0] == "mlp":
         return f"MLP L{step[1]}"
     return f"objective {step[1]}"
@@ -109,6 +111,7 @@ def circuit_to_html(
             "u": repr(u), "v": repr(v),
             "w": round(float(d.get("weight", 0.0)), 6),
             "type": d.get("type"), "svs": d.get("svs_used"),
+            **({"for": _reader_text(d["for_signal"])} if d.get("for_signal") else {}),
         })
     has_m = any(e["type"] == "m" for e in edges)
     has_v = any(e["type"] == "v" for e in edges)
@@ -407,7 +410,7 @@ const DATA = __DATA_JSON__;
     hit.addEventListener("pointermove", ev => {
       showTip(ev, `<b>${nodeName(byId[e.u])}</b> → <b>${nodeName(byId[e.v])}</b><br>
         <span class="t2">${sideText(e.type)} ·
-        ${e.type === "m" || e.type === "v" ? "share" : "weight"} <b>${e.w.toFixed(4)}</b>${e.svs ? " · SV channels " + e.svs : e.type === "m" || e.type === "v" ? "" : " · seed edge"}</span>`);
+        ${e.type === "m" || e.type === "v" ? "share" : "weight"} <b>${e.w.toFixed(4)}</b>${e.svs ? " · SV channels " + e.svs : e.type === "m" || e.type === "v" ? "" : " · seed edge"}${e.for ? " · for " + String(e.for).replace(/</g, "&lt;") : ""}</span>`);
       path.classList.add("hot");
     });
     hit.addEventListener("pointerleave", () => { hideTip(); path.classList.remove("hot"); });

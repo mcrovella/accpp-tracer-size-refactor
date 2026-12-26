@@ -1,0 +1,5638 @@
+{
+ "nodes": {
+  "(9, 6, ' to (1)', ' Mary')": {
+   "attn_weight": 0.5543129444122314
+  },
+  "('Logit direction', ' to (1)')": {},
+  "(9, 9, ' to (1)', ' Mary')": {
+   "attn_weight": 0.42658764123916626
+  },
+  "(10, 0, ' to (1)', ' Mary')": {
+   "attn_weight": 0.34407347440719604
+  },
+  "(10, 10, ' to (1)', ' Mary')": {
+   "attn_weight": 0.25833001732826233
+  },
+  "(10, 'MLP', ' to (1)', ' to (1)')": {},
+  "(6, 'MLP', ' to (1)', ' to (1)')": {},
+  "(8, 6, ' to (1)', ' John (1)')": {
+   "attn_weight": 0.8305947780609131
+  },
+  "(7, 'MLP', ' to (1)', ' to (1)')": {},
+  "(0, 'MLP', ' Mary', ' Mary')": {},
+  "(0, 'AH bias', ' Mary', ' Mary')": {},
+  "(8, 'MLP', ' Mary', ' Mary')": {},
+  "(7, 'MLP', ' Mary', ' Mary')": {},
+  "(5, 'MLP', ' Mary', ' Mary')": {},
+  "(6, 'MLP', ' Mary', ' Mary')": {},
+  "(1, 'MLP', ' Mary', ' Mary')": {},
+  "(9, 'MLP', ' Mary', ' Mary')": {},
+  "(4, 'MLP', ' Mary', ' Mary')": {},
+  "(0, 4, ' Mary', ' Mary')": {
+   "attn_weight": 0.8946151733398438
+  },
+  "(3, 'MLP', ' Mary', ' Mary')": {},
+  "(0, 'AH bias', ' to (1)', ' to (1)')": {},
+  "(5, 'MLP', ' to (1)', ' to (1)')": {},
+  "(1, 10, ' Mary', ' Mary')": {
+   "attn_weight": 0.9996640682220459
+  },
+  "(2, 'MLP', ' Mary', ' Mary')": {},
+  "(0, 5, ' Mary', ' Mary')": {
+   "attn_weight": 0.9931080341339111
+  },
+  "(0, 1, ' Mary', ' Mary')": {
+   "attn_weight": 0.9997708201408386
+  },
+  "(0, 'AH offset', ' to (1)', ' to (1)')": {},
+  "(8, 'MLP', ' to (1)', ' to (1)')": {},
+  "(8, 3, ' to (1)', ' John')": {
+   "attn_weight": 0.31420111656188965
+  },
+  "(3, 'MLP', ' to (1)', ' to (1)')": {},
+  "(0, 8, ' Mary', 'When')": {
+   "attn_weight": 0.7619080543518066
+  },
+  "(1, 'AH bias', ' Mary', ' Mary')": {},
+  "(0, 11, ' Mary', 'When')": {
+   "attn_weight": 0.7875775098800659
+  },
+  "(0, 9, ' Mary', 'When')": {
+   "attn_weight": 0.9255353212356567
+  },
+  "(8, 10, ' to (1)', ' John (1)')": {
+   "attn_weight": 0.505306601524353
+  },
+  "(7, 9, ' to (1)', ' John (1)')": {
+   "attn_weight": 0.5957834124565125
+  },
+  "(7, 3, ' to (1)', ' gave')": {
+   "attn_weight": 0.39783722162246704
+  },
+  "(6, 3, ' John (1)', ' went')": {
+   "attn_weight": 0.362710177898407
+  },
+  "(6, 'MLP', ' John (1)', ' John (1)')": {},
+  "(5, 'MLP', ' John (1)', ' John (1)')": {},
+  "(5, 5, ' John (1)', ' went')": {
+   "attn_weight": 0.8163341283798218
+  },
+  "(1, 'AH bias', ' John (1)', ' John (1)')": {},
+  "(0, 'AH bias', ' John (1)', ' John (1)')": {},
+  "(0, 'MLP', ' John (1)', ' John (1)')": {},
+  "(7, 'MLP', ' John (1)', ' John (1)')": {},
+  "(1, 'MLP', ' John (1)', ' John (1)')": {},
+  "(3, 0, ' John (1)', ' John')": {
+   "attn_weight": 0.5210503339767456
+  },
+  "(5, 0, ' John (1)', ' went')": {
+   "attn_weight": 0.3231232762336731
+  },
+  "(2, 'MLP', ' John (1)', ' John (1)')": {},
+  "(5, 9, ' John (1)', 'When')": {
+   "attn_weight": 0.40727031230926514
+  },
+  "(7, 'MLP', ' John', ' John')": {},
+  "(0, 'MLP', ' John', ' John')": {},
+  "(6, 'MLP', ' John', ' John')": {},
+  "(3, 2, ' John', ' and')": {
+   "attn_weight": 0.6310999393463135
+  },
+  "(5, 'MLP', ' John', ' John')": {},
+  "(3, 8, ' John', ' and')": {
+   "attn_weight": 0.7634198665618896
+  },
+  "(4, 11, ' John', ' and')": {
+   "attn_weight": 0.9999829530715942
+  },
+  "(6, 1, ' John', ' and')": {
+   "attn_weight": 0.5978596210479736
+  },
+  "(2, 8, ' John', 'When')": {
+   "attn_weight": 0.5436575412750244
+  },
+  "(4, 'MLP', ' John', ' John')": {},
+  "(0, 1, ' John', ' John')": {
+   "attn_weight": 0.9841672778129578
+  },
+  "(5, 0, ' John', ' and')": {
+   "attn_weight": 0.7192573547363281
+  },
+  "(3, 'MLP', ' John', ' John')": {},
+  "(0, 'MLP', ' to (1)', ' to (1)')": {},
+  "(5, 8, ' John (1)', ' went')": {
+   "attn_weight": 0.7048742771148682
+  },
+  "(5, 9, ' John (1)', ' and')": {
+   "attn_weight": 0.21561771631240845
+  },
+  "(4, 'MLP', ' John (1)', ' John (1)')": {},
+  "(3, 'MLP', ' John (1)', ' John (1)')": {},
+  "(5, 9, ' to (1)', 'When')": {
+   "attn_weight": 0.8459705710411072
+  },
+  "(6, 0, ' gave', ' John (1)')": {
+   "attn_weight": 0.7912048697471619
+  },
+  "(0, 'MLP', ' gave', ' gave')": {},
+  "(0, 5, ' gave', ' gave')": {
+   "attn_weight": 0.9715504050254822
+  },
+  "(5, 5, ' gave', 'When')": {
+   "attn_weight": 0.947317361831665
+  },
+  "(5, 8, ' gave', 'When')": {
+   "attn_weight": 0.8076302409172058
+  },
+  "(5, 2, ' went', ' Mary')": {
+   "attn_weight": 0.8121424317359924
+  },
+  "(1, 'AH bias', ' went', ' went')": {},
+  "(5, 'MLP', ' went', ' went')": {},
+  "(0, 'MLP', ' went', ' went')": {},
+  "(4, 3, ' went', ' and')": {
+   "attn_weight": 0.8165194988250732
+  },
+  "(3, 'MLP', ' went', ' went')": {},
+  "(5, 10, ' went', ' John')": {
+   "attn_weight": 0.39228785037994385
+  },
+  "(0, 1, ' went', ' went')": {
+   "attn_weight": 0.9950423240661621
+  },
+  "(3, 7, ' went', ' John')": {
+   "attn_weight": 0.6813104748725891
+  },
+  "(5, 10, ' went', ' and')": {
+   "attn_weight": 0.22098730504512787
+  },
+  "(4, 'MLP', ' went', ' went')": {},
+  "(5, 8, ' went', 'When')": {
+   "attn_weight": 0.9343880414962769
+  },
+  "(2, 'AH bias', ' went', ' went')": {},
+  "(3, 5, ' went', ' and')": {
+   "attn_weight": 0.2553125321865082
+  },
+  "(4, 11, ' went', ' John')": {
+   "attn_weight": 0.9999548196792603
+  },
+  "(1, 1, ' went', 'When')": {
+   "attn_weight": 0.6103699207305908
+  },
+  "(0, 11, ' gave', 'When')": {
+   "attn_weight": 0.30920833349227905
+  },
+  "(5, 4, ' John (1)', ',')": {
+   "attn_weight": 0.45237335562705994
+  },
+  "(1, 8, ' John (1)', 'When')": {
+   "attn_weight": 0.365947961807251
+  },
+  "(0, 9, ' John (1)', 'When')": {
+   "attn_weight": 0.2669834792613983
+  },
+  "(4, 1, ' John (1)', ',')": {
+   "attn_weight": 0.7582301497459412
+  },
+  "(4, 7, ' went', ' went')": {
+   "attn_weight": 0.509015679359436
+  },
+  "(3, 8, ' went', ' and')": {
+   "attn_weight": 0.43894433975219727
+  },
+  "(0, 9, ' went', 'When')": {
+   "attn_weight": 0.43833187222480774
+  },
+  "(3, 2, ' went', ' Mary')": {
+   "attn_weight": 0.32768717408180237
+  },
+  "(1, 6, ' went', 'When')": {
+   "attn_weight": 0.8167345523834229
+  },
+  "(1, 4, ' went', 'When')": {
+   "attn_weight": 0.6094826459884644
+  },
+  "(3, 'AH bias', ' went', ' went')": {},
+  "(1, 8, ' went', 'When')": {
+   "attn_weight": 0.6814576983451843
+  },
+  "(2, 9, ' went', ' John')": {
+   "attn_weight": 0.4765501916408539
+  },
+  "(1, 0, ' went', 'When')": {
+   "attn_weight": 0.5869042873382568
+  },
+  "(2, 'MLP', ' went', ' went')": {},
+  "(0, 'AH bias', ' went', ' went')": {},
+  "(3, 5, ' went', ' Mary')": {
+   "attn_weight": 0.10965078324079514
+  },
+  "(1, 7, ' went', 'When')": {
+   "attn_weight": 0.7138090133666992
+  },
+  "(3, 4, ' went', 'When')": {
+   "attn_weight": 0.9496674537658691
+  },
+  "(0, 5, ' went', ' went')": {
+   "attn_weight": 0.9883406162261963
+  },
+  "(1, 'MLP', ' went', ' went')": {},
+  "(0, 'MLP', 'When', 'When')": {},
+  "(2, 'MLP', 'When', 'When')": {},
+  "(1, 'MLP', 'When', 'When')": {},
+  "(3, 'MLP', 'When', 'When')": {},
+  "(0, 'AH bias', ' and', ' and')": {},
+  "(4, 'MLP', ' and', ' and')": {},
+  "(4, 6, ' and', ' Mary')": {
+   "attn_weight": 0.25520309805870056
+  },
+  "(1, 4, ' and', 'When')": {
+   "attn_weight": 0.8152520060539246
+  },
+  "(4, 'AH bias', ' went', ' went')": {},
+  "(1, 'AH bias', ' to (1)', ' to (1)')": {},
+  "(1, 8, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 'AH bias', 'When', 'When')": {},
+  "(0, 11, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 9, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 'AH bias', ' gave', ' gave')": {},
+  "(1, 'AH bias', ' gave', ' gave')": {},
+  "(4, 'AH bias', 'When', 'When')": {},
+  "(1, 1, ' Mary', 'When')": {
+   "attn_weight": 0.9767549633979797
+  },
+  "(1, 4, ' Mary', 'When')": {
+   "attn_weight": 0.9162999391555786
+  },
+  "(2, 5, ' Mary', 'When')": {
+   "attn_weight": 0.9790580868721008
+  },
+  "(3, 10, ' Mary', 'When')": {
+   "attn_weight": 0.9925100803375244
+  },
+  "(1, 7, ' Mary', 'When')": {
+   "attn_weight": 0.9568986296653748
+  },
+  "(3, 1, ' Mary', 'When')": {
+   "attn_weight": 0.9654645919799805
+  },
+  "(0, 10, ' Mary', 'When')": {
+   "attn_weight": 0.6689664721488953
+  },
+  "(4, 'MLP', 'When', 'When')": {},
+  "(1, 'AH bias', ',', ',')": {},
+  "(4, 'MLP', ',', ',')": {},
+  "(0, 'AH bias', ',', ',')": {},
+  "(0, 'MLP', ',', ',')": {},
+  "(0, 1, ',', ',')": {
+   "attn_weight": 0.9567853808403015
+  },
+  "(3, 1, ',', 'When')": {
+   "attn_weight": 0.634529709815979
+  },
+  "(2, 'MLP', ',', ',')": {},
+  "(1, 'MLP', ',', ',')": {},
+  "(2, 'AH bias', ',', ',')": {},
+  "(1, 6, ',', 'When')": {
+   "attn_weight": 0.6112937927246094
+  },
+  "(4, 0, ',', ' to')": {
+   "attn_weight": 0.5213803052902222
+  },
+  "(2, 3, ' John', 'When')": {
+   "attn_weight": 0.5800449848175049
+  },
+  "(0, 'MLP', ' and', ' and')": {},
+  "(1, 'AH bias', ' and', ' and')": {},
+  "(3, 0, ' and', 'When')": {
+   "attn_weight": 0.9954617619514465
+  },
+  "(0, 11, ' went', 'When')": {
+   "attn_weight": 0.462510883808136
+  },
+  "(3, 'MLP', ' and', ' and')": {},
+  "(2, 'MLP', ' and', ' and')": {},
+  "(1, 3, ' and', ' Mary')": {
+   "attn_weight": 0.21691565215587616
+  },
+  "(1, 'MLP', ' and', ' and')": {},
+  "(3, 2, ' and', ' Mary')": {
+   "attn_weight": 0.7956795692443848
+  },
+  "(3, 8, ' and', ' Mary')": {
+   "attn_weight": 0.178218275308609
+  },
+  "(0, 1, ' and', ' and')": {
+   "attn_weight": 0.9918318390846252
+  },
+  "(3, 6, ' and', ' Mary')": {
+   "attn_weight": 0.6563392281532288
+  },
+  "(0, 6, ' and', 'When')": {
+   "attn_weight": 0.6316255927085876
+  },
+  "(1, 1, ' and', 'When')": {
+   "attn_weight": 0.8215183019638062
+  },
+  "(0, 8, ' and', ' and')": {
+   "attn_weight": 0.7009770274162292
+  },
+  "(2, 'AH bias', ' and', ' and')": {},
+  "(1, 3, ' John', ' John')": {
+   "attn_weight": 0.16013215482234955
+  },
+  "(1, 10, ' John', ' Mary')": {
+   "attn_weight": 0.3425089120864868
+  },
+  "(0, 5, ' John', ' John')": {
+   "attn_weight": 0.9633286595344543
+  },
+  "(1, 9, ' John', ' and')": {
+   "attn_weight": 0.11239974200725555
+  },
+  "(0, 11, ' John', 'When')": {
+   "attn_weight": 0.46600261330604553
+  },
+  "(3, 6, ' John', ' Mary')": {
+   "attn_weight": 0.5776946544647217
+  },
+  "(1, 'MLP', ' John', ' John')": {},
+  "(2, 9, ' John', ' Mary')": {
+   "attn_weight": 0.38774487376213074
+  },
+  "(1, 0, ' John', ' John')": {
+   "attn_weight": 0.15386712551116943
+  },
+  "(0, 6, ' John', ' Mary')": {
+   "attn_weight": 0.44481217861175537
+  },
+  "(2, 'MLP', ' John', ' John')": {},
+  "(2, 9, ' John', ' John')": {
+   "attn_weight": 0.2264980971813202
+  },
+  "(0, 'AH bias', ' John', ' John')": {},
+  "(1, 5, ' John', ' Mary')": {
+   "attn_weight": 0.3591354787349701
+  },
+  "(3, 0, ' John', 'When')": {
+   "attn_weight": 0.9162123799324036
+  },
+  "(2, 'AH bias', ' John', ' John')": {},
+  "(2, 8, ' John', ' and')": {
+   "attn_weight": 0.336885005235672
+  },
+  "(1, 1, ' John', ' and')": {
+   "attn_weight": 0.19701677560806274
+  },
+  "(3, 1, ' John', 'When')": {
+   "attn_weight": 0.739523708820343
+  },
+  "(2, 0, ' John', 'When')": {
+   "attn_weight": 0.4389171004295349
+  },
+  "(3, 'AH bias', ' John', ' John')": {},
+  "(0, 7, ' John', ' and')": {
+   "attn_weight": 0.37503519654273987
+  },
+  "(3, 11, ' John', 'When')": {
+   "attn_weight": 0.5656384825706482
+  },
+  "(2, 5, ' John', ' and')": {
+   "attn_weight": 0.5109694600105286
+  },
+  "(0, 9, ' John', 'When')": {
+   "attn_weight": 0.5457496643066406
+  },
+  "(1, 4, ' John', 'When')": {
+   "attn_weight": 0.7110280394554138
+  },
+  "(1, 1, ' John', 'When')": {
+   "attn_weight": 0.680834949016571
+  },
+  "(0, 11, ' John (1)', 'When')": {
+   "attn_weight": 0.18405507504940033
+  },
+  "(1, 8, ',', 'When')": {
+   "attn_weight": 0.40166184306144714
+  },
+  "(0, 'AH bias', ' to', ' to')": {},
+  "(3, 'MLP', ' to', ' to')": {},
+  "(1, 'MLP', ' to', ' to')": {},
+  "(2, 'MLP', ' to', ' to')": {},
+  "(0, 6, ' to', ' to')": {
+   "attn_weight": 0.4079095721244812
+  },
+  "(2, 9, ' John', 'When')": {
+   "attn_weight": 0.2546573877334595
+  },
+  "(2, 9, ' John', ' and')": {
+   "attn_weight": 0.1310996413230896
+  },
+  "(1, 0, ' John', 'When')": {
+   "attn_weight": 0.39556166529655457
+  },
+  "(1, 7, ' John', 'When')": {
+   "attn_weight": 0.7321227788925171
+  },
+  "(1, 'AH bias', ' John', ' John')": {},
+  "(2, 8, ' and', 'When')": {
+   "attn_weight": 0.8886441588401794
+  },
+  "(0, 2, ' and', ' and')": {
+   "attn_weight": 0.5529892444610596
+  },
+  "(2, 9, ' and', ' Mary')": {
+   "attn_weight": 0.560818612575531
+  },
+  "(2, 2, ' and', ' Mary')": {
+   "attn_weight": 0.6230040788650513
+  },
+  "(1, 6, ' John', 'When')": {
+   "attn_weight": 0.6594007015228271
+  },
+  "(2, 2, ' John', ' and')": {
+   "attn_weight": 0.26780664920806885
+  },
+  "(1, 2, ' John', 'When')": {
+   "attn_weight": 0.5717146992683411
+  },
+  "(2, 3, ' John', ' and')": {
+   "attn_weight": 0.1866406351327896
+  },
+  "(0, 'AH offset', ' and', ' and')": {},
+  "(1, 10, ' and', ' Mary')": {
+   "attn_weight": 0.5736911296844482
+  },
+  "(1, 'AH bias', 'When', 'When')": {},
+  "(0, 'AH offset', ' went', ' went')": {},
+  "(0, 'Embedding', 'When', 'When')": {},
+  "(0, 'AH offset', ' John (1)', ' John (1)')": {},
+  "(0, 6, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 10, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 'AH offset', ',', ',')": {},
+  "(0, 1, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 'AH offset', ' John', ' John')": {},
+  "(0, 4, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 5, 'When', 'When')": {
+   "attn_weight": 1.0
+  },
+  "(0, 0, 'When', 'When')": {
+   "attn_weight": 1.0
+  }
+ },
+ "edges": [
+  {
+   "u": "(0, 'AH bias', ' John (1)', ' John (1)')",
+   "v": "(5, 9, ' John (1)', 'When')",
+   "type": "d",
+   "svs_used": "[56]",
+   "weight": 0.28086531162261963
+  },
+  {
+   "u": "(0, 'AH bias', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[4]",
+   "weight": 0.07200682163238525
+  },
+  {
+   "u": "(0, 'AH bias', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[59]",
+   "weight": 0.09918498992919922
+  },
+  {
+   "u": "(0, 'AH bias', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": -0.04291298485205086
+  },
+  {
+   "u": "(0, 'AH bias', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.13929243199289604
+  },
+  {
+   "u": "(0, 'AH bias', ' John', ' John')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.3117036819458008
+  },
+  {
+   "u": "(0, 'AH bias', ' John', ' John')",
+   "v": "(3, 1, ' John', 'When')",
+   "type": "d",
+   "svs_used": "[37]",
+   "weight": 0.5550899058580399
+  },
+  {
+   "u": "(0, 'AH bias', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "s",
+   "svs_used": "[8]",
+   "weight": 0.6331788450479507
+  },
+  {
+   "u": "(0, 'AH bias', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.2434224340478759
+  },
+  {
+   "u": "(0, 'AH bias', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.14447860537858817
+  },
+  {
+   "u": "(0, 'AH bias', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.17661828058952345
+  },
+  {
+   "u": "(0, 'AH bias', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[2]",
+   "weight": 0.06620031595230103
+  },
+  {
+   "u": "(0, 'AH bias', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.05524308979511261
+  },
+  {
+   "u": "(0, 'AH bias', ' Mary', ' Mary')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "s",
+   "svs_used": "[38]",
+   "weight": 0.08422237634658813
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(2, 8, ' and', 'When')",
+   "type": "d",
+   "svs_used": "[2]",
+   "weight": 0.8593363724648952
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.03207826614379883
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "s",
+   "svs_used": "[9]",
+   "weight": 0.42716196179389954
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "s",
+   "svs_used": "[8]",
+   "weight": 0.7528378143906593
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.2679925588788986
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "s",
+   "svs_used": "[11]",
+   "weight": 0.00013434886932373047
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.43493946734089667
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "s",
+   "svs_used": "[37]",
+   "weight": 0.1152113676071167
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.14254208551498687
+  },
+  {
+   "u": "(0, 'AH bias', ' and', ' and')",
+   "v": "(5, 0, ' John', ' and')",
+   "type": "s",
+   "svs_used": "[63]",
+   "weight": 0.19738024473190308
+  },
+  {
+   "u": "(0, 'AH bias', ' gave', ' gave')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "d",
+   "svs_used": "[60, 61]",
+   "weight": 0.30148185789585114
+  },
+  {
+   "u": "(0, 'AH bias', ' gave', ' gave')",
+   "v": "(5, 8, ' gave', 'When')",
+   "type": "d",
+   "svs_used": "[58, 57]",
+   "weight": 0.7567472793161869
+  },
+  {
+   "u": "(0, 'AH bias', ' to (1)', ' to (1)')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[0]",
+   "weight": 0.04946805536746979
+  },
+  {
+   "u": "(0, 'AH bias', ' to (1)', ' to (1)')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "d",
+   "svs_used": "[56]",
+   "weight": 0.3887527287006378
+  },
+  {
+   "u": "(0, 'AH bias', ' to (1)', ' to (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[2]",
+   "weight": 0.0370250940322876
+  },
+  {
+   "u": "(0, 'AH bias', ' to (1)', ' to (1)')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[34, 1]",
+   "weight": 0.03527015447616577
+  },
+  {
+   "u": "(0, 'AH bias', ' to', ' to')",
+   "v": "(4, 0, ',', ' to')",
+   "type": "s",
+   "svs_used": "[29]",
+   "weight": 0.516225122846663
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[59]",
+   "weight": 0.03134870529174805
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[61]",
+   "weight": 0.3862242102622986
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(4, 7, ' went', ' went')",
+   "type": "s",
+   "svs_used": "[62]",
+   "weight": 0.30114714801311493
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(4, 7, ' went', ' went')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.6041712372258751
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[63]",
+   "weight": 0.14541073143482208
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.06618141424722002
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.09184720905779747
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.13251087282967455
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "d",
+   "svs_used": "[18]",
+   "weight": 0.0368843674659729
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.23699234426021576
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.06418746715457455
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.24383335205635115
+  },
+  {
+   "u": "(0, 'AH bias', ' went', ' went')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[58, 57]",
+   "weight": 0.6651425659656525
+  },
+  {
+   "u": "(0, 'AH bias', ',', ',')",
+   "v": "(3, 1, ',', 'When')",
+   "type": "d",
+   "svs_used": "[37]",
+   "weight": 0.5794212929904461
+  },
+  {
+   "u": "(0, 'AH bias', ',', ',')",
+   "v": "(4, 1, ' John (1)', ',')",
+   "type": "s",
+   "svs_used": "[34]",
+   "weight": 0.5954356044530869
+  },
+  {
+   "u": "(0, 'AH bias', ',', ',')",
+   "v": "(4, 1, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.28044742638856296
+  },
+  {
+   "u": "(0, 'AH bias', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.07846377633083904
+  },
+  {
+   "u": "(0, 'AH bias', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.2549308708656324
+  },
+  {
+   "u": "(0, 'AH bias', 'When', 'When')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.021446585655212402
+  },
+  {
+   "u": "(0, 'AH bias', 'When', 'When')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.23286900687940296
+  },
+  {
+   "u": "(0, 'AH bias', 'When', 'When')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "s",
+   "svs_used": "[1, 0]",
+   "weight": 0.5423505306243896
+  },
+  {
+   "u": "(0, 'AH bias', 'When', 'When')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "s",
+   "svs_used": "[2, 1, 0]",
+   "weight": 0.12290465831756592
+  },
+  {
+   "u": "(0, 'AH bias', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.07368144392967224
+  },
+  {
+   "u": "(0, 'AH bias', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "s",
+   "svs_used": "[42, 56]",
+   "weight": 0.07753986120223999
+  },
+  {
+   "u": "(0, 'AH offset', ' John (1)', ' John (1)')",
+   "v": "(1, 8, ' John (1)', 'When')",
+   "type": "d",
+   "svs_used": "[25]",
+   "weight": 0.16880415380001068
+  },
+  {
+   "u": "(0, 'AH offset', ' John', ' John')",
+   "v": "(1, 1, ' John', 'When')",
+   "type": "d",
+   "svs_used": "[55]",
+   "weight": 0.12080401182174683
+  },
+  {
+   "u": "(0, 'AH offset', ' John', ' John')",
+   "v": "(1, 4, ' John', 'When')",
+   "type": "d",
+   "svs_used": "[12]",
+   "weight": 0.13378989696502686
+  },
+  {
+   "u": "(0, 'AH offset', ' John', ' John')",
+   "v": "(1, 6, ' John', 'When')",
+   "type": "d",
+   "svs_used": "[61]",
+   "weight": 0.16911420226097107
+  },
+  {
+   "u": "(0, 'AH offset', ' John', ' John')",
+   "v": "(1, 7, ' John', 'When')",
+   "type": "d",
+   "svs_used": "[59, 40, 32]",
+   "weight": 0.10853993892669678
+  },
+  {
+   "u": "(0, 'AH offset', ' and', ' and')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.07327240705490112
+  },
+  {
+   "u": "(0, 'AH offset', ' to (1)', ' to (1)')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[6, 28, 29]",
+   "weight": 0.07166716456413269
+  },
+  {
+   "u": "(0, 'AH offset', ' to (1)', ' to (1)')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[25]",
+   "weight": 0.019202619791030884
+  },
+  {
+   "u": "(0, 'AH offset', ' went', ' went')",
+   "v": "(1, 0, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.17845940589904785
+  },
+  {
+   "u": "(0, 'AH offset', ' went', ' went')",
+   "v": "(1, 1, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[55]",
+   "weight": 0.14030718803405762
+  },
+  {
+   "u": "(0, 'AH offset', ' went', ' went')",
+   "v": "(1, 4, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[12]",
+   "weight": 0.13131704926490784
+  },
+  {
+   "u": "(0, 'AH offset', ' went', ' went')",
+   "v": "(1, 6, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[61, 60]",
+   "weight": 0.26069700717926025
+  },
+  {
+   "u": "(0, 'AH offset', ' went', ' went')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[59, 40, 32, 35, 55]",
+   "weight": 0.16519933938980103
+  },
+  {
+   "u": "(0, 'AH offset', ' went', ' went')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[25]",
+   "weight": 0.21211904287338257
+  },
+  {
+   "u": "(0, 'AH offset', ',', ',')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "d",
+   "svs_used": "[61, 60]",
+   "weight": 0.30792808532714844
+  },
+  {
+   "u": "(0, 'AH offset', ',', ',')",
+   "v": "(1, 8, ',', 'When')",
+   "type": "d",
+   "svs_used": "[25]",
+   "weight": 0.17898204922676086
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 1, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.14735960428817466
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 4, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.03453651261284416
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 6, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.19602175127051505
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 6, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.11679156106362573
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.043807655572891235
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 8, ' John (1)', 'When')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.3029792008221809
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 4, 3, ' went', ' and')",
+   "weight": 0.294921058148101
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 4, 7, ' went', ' went')",
+   "weight": 0.29737665369500776
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 5, 2, ' went', ' Mary')",
+   "weight": 0.3342534688733523
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.22847041202036625
+  },
+  {
+   "u": "(0, 'Embedding', 'When', 'When')",
+   "v": "(1, 8, ',', 'When')",
+   "type": "v",
+   "svs_used": "('d', 4, 0, ',', ' to')",
+   "weight": 0.30079028089950854
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "d",
+   "svs_used": "[41, 5, 47]",
+   "weight": 0.3246282786130905
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(4, 1, ' John (1)', ',')",
+   "type": "d",
+   "svs_used": "[34, 1]",
+   "weight": 0.4998113512992859
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.12505467236042023
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "d",
+   "svs_used": "[21]",
+   "weight": 0.24157635867595673
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "d",
+   "svs_used": "[4, 61, 17, 35, 13]",
+   "weight": 0.5190919786691666
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "d",
+   "svs_used": "[63, 25, 58]",
+   "weight": 0.5469069331884384
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "s",
+   "svs_used": "[14, 23]",
+   "weight": 0.15759968757629395
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1291109183674539
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "d",
+   "svs_used": "[42, 49]",
+   "weight": 0.12049566209316254
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[7, 0, 4]",
+   "weight": 0.2271333634853363
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.2642614667984039
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.030063286423683167
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.2925082164931877
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[4, 5]",
+   "weight": 0.06461276113986969
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.2372069281329065
+  },
+  {
+   "u": "(0, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.32808305765841034
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "s",
+   "svs_used": "[41, 8]",
+   "weight": 0.31891755759716034
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.3288551953271809
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.27622473308651146
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.44118125590669
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.5197358473004864
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.3424641867017929
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.22660254464148707
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.3084770022235573
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.5753816161097514
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.38790205185319065
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "d",
+   "svs_used": "[8]",
+   "weight": 0.759343599434942
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "d",
+   "svs_used": "[12, 14, 0]",
+   "weight": 0.42364269495010376
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "s",
+   "svs_used": "[3, 15]",
+   "weight": 0.011200428009033203
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.19357282821661256
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.7280210899894
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.20792236232955366
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.28282995425491797
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.36965761984437795
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.3007132011289471
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.2996652703681449
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(5, 0, ' John', ' and')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.17694467306137085
+  },
+  {
+   "u": "(0, 'MLP', ' John', ' John')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "s",
+   "svs_used": "[11]",
+   "weight": 0.02512626349925995
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[4]",
+   "weight": 0.06321647763252258
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.3088888660097665
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.3118561183264644
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 6, 3, ' John (1)', ' went')",
+   "weight": 0.10797051780364698
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.20305439365410807
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61, 6]",
+   "weight": 0.062188923358917236
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.3211376163109782
+  },
+  {
+   "u": "(0, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.3669853305103466
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.3365942833180983
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.4018016113330698
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.6579757127186999
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "s",
+   "svs_used": "[12, 2]",
+   "weight": 0.022828221321105957
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.20755853608270428
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.5299538884565661
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.1265402762243739
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.20482672196835777
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.47268489176007034
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.38044143035244915
+  },
+  {
+   "u": "(0, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.2119425579126927
+  },
+  {
+   "u": "(0, 'MLP', ' gave', ' gave')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "d",
+   "svs_used": "[60]",
+   "weight": 0.2588346004486084
+  },
+  {
+   "u": "(0, 'MLP', ' gave', ' gave')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "d",
+   "svs_used": "[0, 10]",
+   "weight": 0.30472037196159363
+  },
+  {
+   "u": "(0, 'MLP', ' gave', ' gave')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.09309974312782288
+  },
+  {
+   "u": "(0, 'MLP', ' gave', ' gave')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.296262142611075
+  },
+  {
+   "u": "(0, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "d",
+   "svs_used": "[56]",
+   "weight": 0.17926907539367676
+  },
+  {
+   "u": "(0, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "d",
+   "svs_used": "[0]",
+   "weight": 0.1538877636194229
+  },
+  {
+   "u": "(0, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[4, 0]",
+   "weight": 0.25129738450050354
+  },
+  {
+   "u": "(0, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[4, 1]",
+   "weight": 0.16308438777923584
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(1, 6, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[1]",
+   "weight": 0.07235148549079895
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[59]",
+   "weight": 0.03135448694229126
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "d",
+   "svs_used": "[13, 12]",
+   "weight": 0.9096922799944878
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(4, 7, ' went', ' went')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.27574580749299105
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.1145708880518032
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.35062109402588804
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.3031886621494878
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.23916590159029572
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.37651497872601847
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "d",
+   "svs_used": "[18, 31, 22, 20, 0]",
+   "weight": 0.1945561170578003
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.13402822794089006
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.18369848751520643
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.07582052312785732
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": -0.0601233200523269
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.1940730128476303
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.16804921885397148
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.039304714817734246
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.12152311239665183
+  },
+  {
+   "u": "(0, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.143083786356513
+  },
+  {
+   "u": "(0, 'MLP', ',', ',')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "d",
+   "svs_used": "[61]",
+   "weight": 0.04772987961769104
+  },
+  {
+   "u": "(0, 'MLP', ',', ',')",
+   "v": "(4, 1, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.37867506439662574
+  },
+  {
+   "u": "(0, 'MLP', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.1063647626614569
+  },
+  {
+   "u": "(0, 'MLP', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.16491550032595115
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 0, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[2]",
+   "weight": 0.1800042986869812
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 0, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.9511610701603318
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 1, ' John', 'When')",
+   "type": "s",
+   "svs_used": "[55]",
+   "weight": 0.07511281967163086
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 1, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.8791970028862336
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 1, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[52, 55]",
+   "weight": 0.17558851838111877
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 1, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.8201749892487804
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 1, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.9651079140271104
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 4, ' John', 'When')",
+   "type": "s",
+   "svs_used": "[4, 12]",
+   "weight": 0.14205265045166016
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 4, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.8664138371931466
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 4, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.9482047385206771
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 4, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[4, 12]",
+   "weight": 0.15832474827766418
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 4, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.9971846941913298
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ' John', 'When')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.2746261954307556
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.8305858416754992
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.8321464320903603
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[61, 1]",
+   "weight": 0.33858782052993774
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.7064633021628045
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.8016831359345926
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "s",
+   "svs_used": "[61, 54]",
+   "weight": 0.23939377069473267
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.7452318624633948
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 7, ' John', 'When')",
+   "type": "s",
+   "svs_used": "[59, 29]",
+   "weight": 0.1447468400001526
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 7, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.8554645995872615
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[59, 3, 29, 5]",
+   "weight": 0.23670455813407898
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.86535602000937
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.7933137820046147
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ' John (1)', 'When')",
+   "type": "s",
+   "svs_used": "[25, 27, 29]",
+   "weight": 0.12921474874019623
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ' John (1)', 'When')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.6249279804631764
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[25, 27, 26]",
+   "weight": 0.18815281987190247
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 4, 3, ' went', ' and')",
+   "weight": 0.6229572243972961
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 4, 7, ' went', ' went')",
+   "weight": 0.6331341861224166
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 5, 2, ' went', ' Mary')",
+   "weight": 0.616221083817867
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.6207578118544291
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ',', 'When')",
+   "type": "s",
+   "svs_used": "[25, 24]",
+   "weight": 0.1306661069393158
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(1, 8, ',', 'When')",
+   "type": "v",
+   "svs_used": "('d', 4, 0, ',', ' to')",
+   "weight": 0.6205529133786148
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(2, 8, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.23318179965545674
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(2, 8, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.21112613921998238
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.07340533350971647
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ' John', 'When')",
+   "type": "s",
+   "svs_used": "[38]",
+   "weight": 0.3482229709625244
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ',', 'When')",
+   "type": "s",
+   "svs_used": "[38]",
+   "weight": 0.42740657925605774
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.06314104795455933
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[60]",
+   "weight": 0.1325179934501648
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.058333755511795454
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.45403924584388733
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.06206663664622173
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.28591448068618774
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.08370099568943688
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' John (1)', 'When')",
+   "type": "s",
+   "svs_used": "[56, 63]",
+   "weight": 0.17807607352733612
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' John (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.053696372764336586
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "s",
+   "svs_used": "[56, 63, 55, 54, 42]",
+   "weight": 0.300964817404747
+  },
+  {
+   "u": "(0, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.0524653797169081
+  },
+  {
+   "u": "(0, 0, 'When', 'When')",
+   "v": "(1, 6, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.11117208796076733
+  },
+  {
+   "u": "(0, 1, ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.07454778436804427
+  },
+  {
+   "u": "(0, 1, ' John', ' John')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.06305677409385288
+  },
+  {
+   "u": "(0, 1, ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.04350112494072121
+  },
+  {
+   "u": "(0, 1, ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.039138921537688304
+  },
+  {
+   "u": "(0, 1, ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.06217352103386785
+  },
+  {
+   "u": "(0, 1, ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.08011131678353857
+  },
+  {
+   "u": "(0, 1, ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.05929172784211579
+  },
+  {
+   "u": "(0, 1, ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.1409749316714792
+  },
+  {
+   "u": "(0, 1, ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.13303624390692972
+  },
+  {
+   "u": "(0, 1, 'When', 'When')",
+   "v": "(1, 6, ',', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.023570477962493896
+  },
+  {
+   "u": "(0, 10, ' Mary', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.13768369383645246
+  },
+  {
+   "u": "(0, 10, 'When', 'When')",
+   "v": "(1, 1, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.11232096031463383
+  },
+  {
+   "u": "(0, 10, 'When', 'When')",
+   "v": "(1, 6, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.1735772338425827
+  },
+  {
+   "u": "(0, 10, 'When', 'When')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.19880171526406337
+  },
+  {
+   "u": "(0, 11, ' John (1)', 'When')",
+   "v": "(4, 1, ' John (1)', ',')",
+   "type": "d",
+   "svs_used": "[39]",
+   "weight": 0.1331111341714859
+  },
+  {
+   "u": "(0, 11, ' John', 'When')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "d",
+   "svs_used": "[10]",
+   "weight": 0.6101265605539083
+  },
+  {
+   "u": "(0, 11, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "s",
+   "svs_used": "[12]",
+   "weight": 0.5934604108333588
+  },
+  {
+   "u": "(0, 11, ' Mary', 'When')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.023588314652442932
+  },
+  {
+   "u": "(0, 11, ' Mary', 'When')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.07156002521514893
+  },
+  {
+   "u": "(0, 11, ' gave', 'When')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "d",
+   "svs_used": "[26]",
+   "weight": 0.27152757346630096
+  },
+  {
+   "u": "(0, 11, ' went', 'When')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "d",
+   "svs_used": "[10]",
+   "weight": 0.6730777798220515
+  },
+  {
+   "u": "(0, 11, ' went', 'When')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "d",
+   "svs_used": "[41]",
+   "weight": 0.23462623357772827
+  },
+  {
+   "u": "(0, 11, 'When', 'When')",
+   "v": "(1, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.13598850735055887
+  },
+  {
+   "u": "(0, 11, 'When', 'When')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[62]",
+   "weight": 0.09342479705810547
+  },
+  {
+   "u": "(0, 11, 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "s",
+   "svs_used": "[62, 63]",
+   "weight": 0.06847691535949707
+  },
+  {
+   "u": "(0, 2, ' and', ' and')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.04219883418116465
+  },
+  {
+   "u": "(0, 2, ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.0713078803662764
+  },
+  {
+   "u": "(0, 4, ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.0417981166623722
+  },
+  {
+   "u": "(0, 4, ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.03970800539511419
+  },
+  {
+   "u": "(0, 4, 'When', 'When')",
+   "v": "(1, 4, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.09315307406537701
+  },
+  {
+   "u": "(0, 5, ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.0276264706027249
+  },
+  {
+   "u": "(0, 5, ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "s",
+   "svs_used": "[12]",
+   "weight": 0.022972404956817627
+  },
+  {
+   "u": "(0, 5, ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.04448590361362021
+  },
+  {
+   "u": "(0, 5, ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.05653383428781713
+  },
+  {
+   "u": "(0, 5, ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.05694747552668475
+  },
+  {
+   "u": "(0, 5, ' gave', ' gave')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.047816261649131775
+  },
+  {
+   "u": "(0, 5, ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.0663577249181843
+  },
+  {
+   "u": "(0, 5, 'When', 'When')",
+   "v": "(1, 7, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.2371269109516967
+  },
+  {
+   "u": "(0, 6, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.033160375621091004
+  },
+  {
+   "u": "(0, 6, ' and', 'When')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.06297110965661123
+  },
+  {
+   "u": "(0, 6, ' to', ' to')",
+   "v": "(4, 0, ',', ' to')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.20666047173630883
+  },
+  {
+   "u": "(0, 6, 'When', 'When')",
+   "v": "(1, 0, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.010664946388183643
+  },
+  {
+   "u": "(0, 6, 'When', 'When')",
+   "v": "(1, 7, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.13143013299605846
+  },
+  {
+   "u": "(0, 7, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.0192699286881391
+  },
+  {
+   "u": "(0, 8, ' Mary', 'When')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.0587540864944458
+  },
+  {
+   "u": "(0, 8, ' Mary', 'When')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.0245816707611084
+  },
+  {
+   "u": "(0, 8, ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.10817029383370165
+  },
+  {
+   "u": "(0, 9, ' John (1)', 'When')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "s",
+   "svs_used": "[26]",
+   "weight": 0.09843799471855164
+  },
+  {
+   "u": "(0, 9, ' John', 'When')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.11416225631774368
+  },
+  {
+   "u": "(0, 9, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.037129741623220226
+  },
+  {
+   "u": "(0, 9, ' Mary', 'When')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[62]",
+   "weight": 0.01871398091316223
+  },
+  {
+   "u": "(0, 9, ' went', 'When')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.05115615285931661
+  },
+  {
+   "u": "(0, 9, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.05246399559728007
+  },
+  {
+   "u": "(0, 9, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.04881394191353007
+  },
+  {
+   "u": "(0, 9, 'When', 'When')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.11056101322174072
+  },
+  {
+   "u": "(0, 9, 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[60]",
+   "weight": 0.10038772225379944
+  },
+  {
+   "u": "(0, 9, 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "s",
+   "svs_used": "[56]",
+   "weight": 0.02758549153804779
+  },
+  {
+   "u": "(1, 'AH bias', ' John (1)', ' John (1)')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "s",
+   "svs_used": "[26]",
+   "weight": 0.05206221342086792
+  },
+  {
+   "u": "(1, 'AH bias', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.08921852707862854
+  },
+  {
+   "u": "(1, 'AH bias', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.12206703261099608
+  },
+  {
+   "u": "(1, 'AH bias', ' Mary', ' Mary')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "s",
+   "svs_used": "[38]",
+   "weight": 0.28085988759994507
+  },
+  {
+   "u": "(1, 'AH bias', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.04994216561317444
+  },
+  {
+   "u": "(1, 'AH bias', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.042363256216049194
+  },
+  {
+   "u": "(1, 'AH bias', ' and', ' and')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.056631386280059814
+  },
+  {
+   "u": "(1, 'AH bias', ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.19779020636843592
+  },
+  {
+   "u": "(1, 'AH bias', ' and', ' and')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.33059891646067485
+  },
+  {
+   "u": "(1, 'AH bias', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "s",
+   "svs_used": "[41]",
+   "weight": 0.19334197044372559
+  },
+  {
+   "u": "(1, 'AH bias', ' gave', ' gave')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "d",
+   "svs_used": "[61]",
+   "weight": 0.25099316239356995
+  },
+  {
+   "u": "(1, 'AH bias', ' to (1)', ' to (1)')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "d",
+   "svs_used": "[56]",
+   "weight": 0.10963761806488037
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "d",
+   "svs_used": "[61]",
+   "weight": 0.22294360399246216
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1150175409308209
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.0823989716270698
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[60]",
+   "weight": 0.17248943448066711
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.18197283374060166
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.11907356288369295
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.21605950017785513
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.4052915871143341
+  },
+  {
+   "u": "(1, 'AH bias', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[57]",
+   "weight": 0.10050830245018005
+  },
+  {
+   "u": "(1, 'AH bias', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "s",
+   "svs_used": "[25]",
+   "weight": 0.21400317549705505
+  },
+  {
+   "u": "(1, 'AH bias', 'When', 'When')",
+   "v": "(2, 8, ' and', 'When')",
+   "type": "s",
+   "svs_used": "[2]",
+   "weight": 0.1426059603691101
+  },
+  {
+   "u": "(1, 'AH bias', 'When', 'When')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.08386558294296265
+  },
+  {
+   "u": "(1, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[4]",
+   "weight": 0.03552795946598053
+  },
+  {
+   "u": "(1, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.10924796965143717
+  },
+  {
+   "u": "(1, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.18167391434741573
+  },
+  {
+   "u": "(1, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.07334838603703417
+  },
+  {
+   "u": "(1, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.05631299843226641
+  },
+  {
+   "u": "(1, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.0483137995297331
+  },
+  {
+   "u": "(1, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[2]",
+   "weight": 0.03462114930152893
+  },
+  {
+   "u": "(1, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.0429113507270813
+  },
+  {
+   "u": "(1, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.043868786665001755
+  },
+  {
+   "u": "(1, 'MLP', ' and', ' and')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.12134325454684769
+  },
+  {
+   "u": "(1, 'MLP', ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.14997959022889845
+  },
+  {
+   "u": "(1, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.198386156007858
+  },
+  {
+   "u": "(1, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.18146167829769907
+  },
+  {
+   "u": "(1, 'MLP', ' to', ' to')",
+   "v": "(4, 0, ',', ' to')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.24831870053149865
+  },
+  {
+   "u": "(1, 'MLP', ' went', ' went')",
+   "v": "(4, 7, ' went', ' went')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.1337479951272704
+  },
+  {
+   "u": "(1, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.06297295215521553
+  },
+  {
+   "u": "(1, 'MLP', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.09102953977642317
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(2, 8, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.6951980233961416
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(2, 8, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.702028776249635
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.19341423720830953
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.16439892785308782
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.16930695339131172
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.17954724891877363
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.1485998422127243
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.18340194114994365
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ',', 'When')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.1933235715124068
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ',', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.18513273544196165
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.17660038031239353
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.15992821024771156
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.13730205478091667
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.12270577453728138
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.17639530602106154
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' John (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.1625513380691512
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "s",
+   "svs_used": "[56]",
+   "weight": 0.01867257058620453
+  },
+  {
+   "u": "(1, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.1419115202765208
+  },
+  {
+   "u": "(1, 0, ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.035815092084883815
+  },
+  {
+   "u": "(1, 0, ' John', 'When')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.025894524163383125
+  },
+  {
+   "u": "(1, 0, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.017129915220562036
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.13763690523079
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.38639720136470984
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.1433517041005785
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.14377144242330092
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.07580656908332267
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.12157763649120434
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.13226722571121974
+  },
+  {
+   "u": "(1, 1, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.04583142656064684
+  },
+  {
+   "u": "(1, 1, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.13948404717860574
+  },
+  {
+   "u": "(1, 1, ' Mary', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 6, 3, ' John (1)', ' went')",
+   "weight": 0.2182679910824638
+  },
+  {
+   "u": "(1, 1, ' and', 'When')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.09204199255216103
+  },
+  {
+   "u": "(1, 1, ' and', 'When')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.16189224693605425
+  },
+  {
+   "u": "(1, 1, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.0332572321824076
+  },
+  {
+   "u": "(1, 1, ' went', 'When')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.07211039108921641
+  },
+  {
+   "u": "(1, 10, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "s",
+   "svs_used": "[10]",
+   "weight": 0.008286714553833008
+  },
+  {
+   "u": "(1, 10, ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[60]",
+   "weight": 0.02887013554573059
+  },
+  {
+   "u": "(1, 10, ' and', ' Mary')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.06944817304611206
+  },
+  {
+   "u": "(1, 2, ' John', 'When')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.08503881525112775
+  },
+  {
+   "u": "(1, 3, ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "s",
+   "svs_used": "[10]",
+   "weight": 0.00023311376571655273
+  },
+  {
+   "u": "(1, 3, ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.02363486723235165
+  },
+  {
+   "u": "(1, 3, ' and', ' Mary')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.12399180430550681
+  },
+  {
+   "u": "(1, 4, ' John', 'When')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.09748031920904757
+  },
+  {
+   "u": "(1, 4, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.029667151261371608
+  },
+  {
+   "u": "(1, 4, ' Mary', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 6, 3, ' John (1)', ' went')",
+   "weight": 0.10438663510185481
+  },
+  {
+   "u": "(1, 4, ' and', 'When')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "s",
+   "svs_used": "[10]",
+   "weight": 0.8980445861816406
+  },
+  {
+   "u": "(1, 4, ' and', 'When')",
+   "v": "(5, 0, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.22725831922334833
+  },
+  {
+   "u": "(1, 4, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.02051614888096452
+  },
+  {
+   "u": "(1, 5, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.06902962375598494
+  },
+  {
+   "u": "(1, 5, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.05049306200379441
+  },
+  {
+   "u": "(1, 5, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.05724473087800995
+  },
+  {
+   "u": "(1, 6, ' John', 'When')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.0929787288432906
+  },
+  {
+   "u": "(1, 6, ' John', 'When')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.08758244966510453
+  },
+  {
+   "u": "(1, 6, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": -0.00010246855484628477
+  },
+  {
+   "u": "(1, 6, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.09707709291227636
+  },
+  {
+   "u": "(1, 6, ',', 'When')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.04225960804507369
+  },
+  {
+   "u": "(1, 7, ' John', 'When')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.027919010631399604
+  },
+  {
+   "u": "(1, 7, ' Mary', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 6, 3, ' John (1)', ' went')",
+   "weight": 0.06944891455994788
+  },
+  {
+   "u": "(1, 7, ' went', 'When')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.12272081962305319
+  },
+  {
+   "u": "(1, 7, ' went', 'When')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1957205078206097
+  },
+  {
+   "u": "(1, 8, ' John (1)', 'When')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "s",
+   "svs_used": "[26]",
+   "weight": 0.12812092900276184
+  },
+  {
+   "u": "(1, 8, ' went', 'When')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "d",
+   "svs_used": "[41]",
+   "weight": 0.32632750272750854
+  },
+  {
+   "u": "(1, 8, ' went', 'When')",
+   "v": "(4, 7, ' went', ' went')",
+   "type": "d",
+   "svs_used": "[63]",
+   "weight": 0.25941354036331177
+  },
+  {
+   "u": "(1, 8, ' went', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "d",
+   "svs_used": "[31]",
+   "weight": 0.05920290946960449
+  },
+  {
+   "u": "(1, 8, ' went', 'When')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.048876284946103105
+  },
+  {
+   "u": "(1, 8, ',', 'When')",
+   "v": "(4, 0, ',', ' to')",
+   "type": "d",
+   "svs_used": "[28]",
+   "weight": 0.32784345746040344
+  },
+  {
+   "u": "(1, 8, 'When', 'When')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[62]",
+   "weight": 0.09662342071533203
+  },
+  {
+   "u": "(1, 8, 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[60]",
+   "weight": 0.07049374282360077
+  },
+  {
+   "u": "(1, 8, 'When', 'When')",
+   "v": "(5, 8, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.22394929826259613
+  },
+  {
+   "u": "(1, 8, 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.3804476261138916
+  },
+  {
+   "u": "(1, 8, 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "s",
+   "svs_used": "[63, 62]",
+   "weight": 0.07716687023639679
+  },
+  {
+   "u": "(1, 9, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "s",
+   "svs_used": "[12]",
+   "weight": 0.13808345794677734
+  },
+  {
+   "u": "(10, 'MLP', ' to (1)', ' to (1)')",
+   "v": "('Logit direction', ' to (1)')",
+   "type": "d",
+   "svs_used": null,
+   "weight": 0.44510921835899353
+  },
+  {
+   "u": "(10, 0, ' to (1)', ' Mary')",
+   "v": "('Logit direction', ' to (1)')",
+   "type": "d",
+   "svs_used": null,
+   "weight": 0.6827609539031982
+  },
+  {
+   "u": "(10, 10, ' to (1)', ' Mary')",
+   "v": "('Logit direction', ' to (1)')",
+   "type": "d",
+   "svs_used": null,
+   "weight": 0.5768573880195618
+  },
+  {
+   "u": "(2, 'AH bias', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.13501575932581728
+  },
+  {
+   "u": "(2, 'AH bias', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.06020734407437309
+  },
+  {
+   "u": "(2, 'AH bias', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.04481003045385157
+  },
+  {
+   "u": "(2, 'AH bias', ' went', ' went')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "d",
+   "svs_used": "[0]",
+   "weight": 0.0003178119659423828
+  },
+  {
+   "u": "(2, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.0549806231592513
+  },
+  {
+   "u": "(2, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.041535195907441674
+  },
+  {
+   "u": "(2, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.059559853117695245
+  },
+  {
+   "u": "(2, 'AH bias', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.14164367664845168
+  },
+  {
+   "u": "(2, 'AH bias', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.18891922275308556
+  },
+  {
+   "u": "(2, 'AH bias', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.05430521791240428
+  },
+  {
+   "u": "(2, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.1349438247847136
+  },
+  {
+   "u": "(2, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.10954971744100857
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.25334824500248837
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.1893830369069346
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.3590115917856329
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.2775572877745666
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.224288902006298
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.16037744450288788
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.3470421160630673
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.07513051126116477
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.23659650671031712
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.2759152423428633
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.022740334495901432
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.11110944420419736
+  },
+  {
+   "u": "(2, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.15706025729699474
+  },
+  {
+   "u": "(2, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.04933527874065179
+  },
+  {
+   "u": "(2, 'MLP', ' Mary', ' Mary')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 6, 3, ' John (1)', ' went')",
+   "weight": 0.31463435595782185
+  },
+  {
+   "u": "(2, 'MLP', ' Mary', ' Mary')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.27613123534158385
+  },
+  {
+   "u": "(2, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.06559211351356423
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.2108813413807703
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.7661272429897747
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.3545901314326389
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.21923718277429546
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.1422962220123274
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.2123065881980966
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.2776922926050059
+  },
+  {
+   "u": "(2, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1856955036434874
+  },
+  {
+   "u": "(2, 'MLP', ' to', ' to')",
+   "v": "(4, 0, ',', ' to')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.23972895335696096
+  },
+  {
+   "u": "(2, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.13539081124985503
+  },
+  {
+   "u": "(2, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1667354851436275
+  },
+  {
+   "u": "(2, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.0706775975854925
+  },
+  {
+   "u": "(2, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.24917390741304526
+  },
+  {
+   "u": "(2, 'MLP', ',', ',')",
+   "v": "(4, 1, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.39206449591166814
+  },
+  {
+   "u": "(2, 'MLP', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.14968049288147647
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.7673340705371974
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.7476002200537002
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.7630313254209055
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.7560263651945586
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 0, ' and', 'When')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.7514467393404778
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ' John', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.7441024167205406
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ',', 'When')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.7584409333978764
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 1, ',', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.7406104795491598
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.09151807427406311
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(3, 4, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.7625860370400604
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[0, 60]",
+   "weight": 0.22666463255882263
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.6463764060410307
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.6677325819947943
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.7046959747244265
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.630905071242707
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' John (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.6489329671843403
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "s",
+   "svs_used": "[56, 42, 54]",
+   "weight": 0.11466194689273834
+  },
+  {
+   "u": "(2, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.6643881833549835
+  },
+  {
+   "u": "(2, 0, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.09012759034882953
+  },
+  {
+   "u": "(2, 2, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.08538379771516598
+  },
+  {
+   "u": "(2, 2, ' and', ' Mary')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.06727360750879331
+  },
+  {
+   "u": "(2, 3, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.04506988501521779
+  },
+  {
+   "u": "(2, 3, ' John', 'When')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "d",
+   "svs_used": "[1]",
+   "weight": 0.07349056005477905
+  },
+  {
+   "u": "(2, 5, ' John', ' and')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.13947765654738223
+  },
+  {
+   "u": "(2, 5, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.18375438439092542
+  },
+  {
+   "u": "(2, 5, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.21091979197150312
+  },
+  {
+   "u": "(2, 5, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.018053446315329836
+  },
+  {
+   "u": "(2, 5, ' Mary', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 6, 3, ' John (1)', ' went')",
+   "weight": 0.07253484161242309
+  },
+  {
+   "u": "(2, 8, ' John', ' and')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.07951491722833305
+  },
+  {
+   "u": "(2, 8, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.05859698230908827
+  },
+  {
+   "u": "(2, 8, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.05117874291330901
+  },
+  {
+   "u": "(2, 8, ' John', 'When')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.09979341268008121
+  },
+  {
+   "u": "(2, 8, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1401888743389298
+  },
+  {
+   "u": "(2, 8, ' John', 'When')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.07375471884365582
+  },
+  {
+   "u": "(2, 8, ' and', 'When')",
+   "v": "(3, 2, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.16656276275460952
+  },
+  {
+   "u": "(2, 8, ' and', 'When')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.1421367457491988
+  },
+  {
+   "u": "(2, 9, ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.025432220164578717
+  },
+  {
+   "u": "(2, 9, ' John', ' Mary')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.0946473411144626
+  },
+  {
+   "u": "(2, 9, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.03712645024543543
+  },
+  {
+   "u": "(2, 9, ' John', ' and')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.12648739752513213
+  },
+  {
+   "u": "(2, 9, ' John', ' and')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": -0.003951002693296646
+  },
+  {
+   "u": "(2, 9, ' John', 'When')",
+   "v": "(3, 0, ' John (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.11296507048669296
+  },
+  {
+   "u": "(2, 9, ' John', 'When')",
+   "v": "(3, 7, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": -0.0015461844419578925
+  },
+  {
+   "u": "(2, 9, ' and', ' Mary')",
+   "v": "(3, 8, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.1463907734928251
+  },
+  {
+   "u": "(2, 9, ' went', ' John')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.0477781166587668
+  },
+  {
+   "u": "(2, 9, ' went', ' John')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.1300034156337298
+  },
+  {
+   "u": "(2, 9, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.03370963730482812
+  },
+  {
+   "u": "(3, 'AH bias', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.04281990381916981
+  },
+  {
+   "u": "(3, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.033829846359477736
+  },
+  {
+   "u": "(3, 'AH bias', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.03650315988757956
+  },
+  {
+   "u": "(3, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.19189702374064047
+  },
+  {
+   "u": "(3, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.05295908967007226
+  },
+  {
+   "u": "(3, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.05728462673737143
+  },
+  {
+   "u": "(3, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.11467819935455277
+  },
+  {
+   "u": "(3, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.16264088180407446
+  },
+  {
+   "u": "(3, 'MLP', ' John', ' John')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.09824604524315785
+  },
+  {
+   "u": "(3, 'MLP', ' John', ' John')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.05934306105389529
+  },
+  {
+   "u": "(3, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.03549531949332027
+  },
+  {
+   "u": "(3, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.06791766384336845
+  },
+  {
+   "u": "(3, 'MLP', ' Mary', ' Mary')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.20732193783162017
+  },
+  {
+   "u": "(3, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.0638617074622248
+  },
+  {
+   "u": "(3, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.038710586161692276
+  },
+  {
+   "u": "(3, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.18865376710891724
+  },
+  {
+   "u": "(3, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.3121157880744499
+  },
+  {
+   "u": "(3, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.11626728537516957
+  },
+  {
+   "u": "(3, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.27766437137085437
+  },
+  {
+   "u": "(3, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.1977003472438786
+  },
+  {
+   "u": "(3, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.3246209591619807
+  },
+  {
+   "u": "(3, 'MLP', ' and', ' and')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.3180756449327963
+  },
+  {
+   "u": "(3, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[1]",
+   "weight": 0.06718611717224121
+  },
+  {
+   "u": "(3, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[17, 34]",
+   "weight": 0.031044796109199524
+  },
+  {
+   "u": "(3, 'MLP', ' to', ' to')",
+   "v": "(4, 0, ',', ' to')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.2713200622994968
+  },
+  {
+   "u": "(3, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.16380277468624363
+  },
+  {
+   "u": "(3, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.19612282551656404
+  },
+  {
+   "u": "(3, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.14047829998446898
+  },
+  {
+   "u": "(3, 'MLP', ' went', ' went')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "d",
+   "svs_used": "[9]",
+   "weight": 0.029781877994537354
+  },
+  {
+   "u": "(3, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.1263608091312572
+  },
+  {
+   "u": "(3, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.1523202083068605
+  },
+  {
+   "u": "(3, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.07018501381058713
+  },
+  {
+   "u": "(3, 'MLP', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.060387792675000045
+  },
+  {
+   "u": "(3, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' gave', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.061114036877443795
+  },
+  {
+   "u": "(3, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.062472760301415936
+  },
+  {
+   "u": "(3, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.06348216944079914
+  },
+  {
+   "u": "(3, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' John (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.0610782503672079
+  },
+  {
+   "u": "(3, 'MLP', 'When', 'When')",
+   "v": "(5, 9, ' to (1)', 'When')",
+   "type": "v",
+   "svs_used": "('d', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.06126485307247976
+  },
+  {
+   "u": "(3, 0, ' John (1)', ' John')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[4]",
+   "weight": 0.017530173063278198
+  },
+  {
+   "u": "(3, 0, ' John (1)', ' John')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[2]",
+   "weight": 0.020459070801734924
+  },
+  {
+   "u": "(3, 0, ' John (1)', ' John')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.16489077916177874
+  },
+  {
+   "u": "(3, 0, ' John (1)', ' John')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.08433006274003985
+  },
+  {
+   "u": "(3, 0, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.06630497043253902
+  },
+  {
+   "u": "(3, 0, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.05170445139794672
+  },
+  {
+   "u": "(3, 0, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.034977583024792404
+  },
+  {
+   "u": "(3, 0, ' and', 'When')",
+   "v": "(4, 11, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.2476240899824228
+  },
+  {
+   "u": "(3, 0, ' and', 'When')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.2274162611641698
+  },
+  {
+   "u": "(3, 1, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.11553794185853601
+  },
+  {
+   "u": "(3, 1, ' Mary', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.17147383926654827
+  },
+  {
+   "u": "(3, 1, ',', 'When')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.04301862191121385
+  },
+  {
+   "u": "(3, 1, ',', 'When')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.10038461397944168
+  },
+  {
+   "u": "(3, 10, ' Mary', 'When')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "v",
+   "svs_used": "('s', 6, 3, ' John (1)', ' went')",
+   "weight": 0.07043097556765382
+  },
+  {
+   "u": "(3, 11, ' John', 'When')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.0683974495665887
+  },
+  {
+   "u": "(3, 2, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.13258762021640333
+  },
+  {
+   "u": "(3, 2, ' John', ' and')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.14992733544779446
+  },
+  {
+   "u": "(3, 2, ' and', ' Mary')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.13747796830794398
+  },
+  {
+   "u": "(3, 2, ' and', ' Mary')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.014813299753183237
+  },
+  {
+   "u": "(3, 2, ' went', ' Mary')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.029950337868197043
+  },
+  {
+   "u": "(3, 4, ' went', 'When')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.131358014669458
+  },
+  {
+   "u": "(3, 5, ' went', ' Mary')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.053591379968987884
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.08298834458696167
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.06734894947738596
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.16219931647324867
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.08555395327995825
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.24183196629206294
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.08257584903169826
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.14274212648884183
+  },
+  {
+   "u": "(3, 5, ' went', ' and')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.06677553909639877
+  },
+  {
+   "u": "(3, 6, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.07417262554832028
+  },
+  {
+   "u": "(3, 6, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.07665947867681344
+  },
+  {
+   "u": "(3, 6, ' John', ' Mary')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 5, 5, ' John (1)', ' went')",
+   "weight": 0.05947182390546186
+  },
+  {
+   "u": "(3, 6, ' and', ' Mary')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.0756220188788725
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.12654174422734035
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.14932494430889665
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.053441670742479234
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.06357443661651326
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.10682323197040533
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.18547569635802216
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.05796969755391322
+  },
+  {
+   "u": "(3, 7, ' went', ' John')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.05553779204767948
+  },
+  {
+   "u": "(3, 8, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.09189176776743185
+  },
+  {
+   "u": "(3, 8, ' John', ' and')",
+   "v": "(4, 11, ' went', ' John')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.07140273504331233
+  },
+  {
+   "u": "(3, 8, ' John', ' and')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.11323311353525921
+  },
+  {
+   "u": "(3, 8, ' and', ' Mary')",
+   "v": "(4, 3, ' went', ' and')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.05766589098702968
+  },
+  {
+   "u": "(3, 8, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.05387581744570025
+  },
+  {
+   "u": "(3, 8, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.12426446087486692
+  },
+  {
+   "u": "(3, 8, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.019606314697133025
+  },
+  {
+   "u": "(3, 8, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.045464505823441935
+  },
+  {
+   "u": "(4, 'AH bias', ' went', ' went')",
+   "v": "(5, 2, ' went', ' Mary')",
+   "type": "d",
+   "svs_used": "[1]",
+   "weight": 0.033889949321746826
+  },
+  {
+   "u": "(4, 'AH bias', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.10391254643036003
+  },
+  {
+   "u": "(4, 'AH bias', 'When', 'When')",
+   "v": "(5, 5, ' gave', 'When')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.12784838676452637
+  },
+  {
+   "u": "(4, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "d",
+   "svs_used": "[4]",
+   "weight": 0.10799974203109741
+  },
+  {
+   "u": "(4, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.03178197145462036
+  },
+  {
+   "u": "(4, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.06744667887687683
+  },
+  {
+   "u": "(4, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.0735150732241329
+  },
+  {
+   "u": "(4, 'MLP', ' John', ' John')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.06407315973316476
+  },
+  {
+   "u": "(4, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.0423584507121598
+  },
+  {
+   "u": "(4, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.03633318044710169
+  },
+  {
+   "u": "(4, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.029178134631804315
+  },
+  {
+   "u": "(4, 'MLP', ' and', ' and')",
+   "v": "(5, 0, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.466094055987329
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.28133921572569187
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.15008668332383696
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.3240952533283118
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.25489202087540286
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.2537789358787533
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.24455749578222177
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.33017154603939647
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.28380207673944985
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.7390099831753968
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.27665342521438896
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.2853059230304202
+  },
+  {
+   "u": "(4, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.051780886995430486
+  },
+  {
+   "u": "(4, 'MLP', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.09563462343498139
+  },
+  {
+   "u": "(4, 'MLP', ',', ',')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.31229458888025957
+  },
+  {
+   "u": "(4, 'MLP', 'When', 'When')",
+   "v": "(5, 8, ' went', 'When')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.04883414791636573
+  },
+  {
+   "u": "(4, 0, ',', ' to')",
+   "v": "(5, 4, ' John (1)', ',')",
+   "type": "v",
+   "svs_used": "('s', 6, 0, ' gave', ' John (1)')",
+   "weight": 0.04112205933440283
+  },
+  {
+   "u": "(4, 1, ' John (1)', ',')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.08103310551457193
+  },
+  {
+   "u": "(4, 11, ' John', ' and')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.08018622934997724
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[13, 17]",
+   "weight": 0.2832432687282562
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.10311604583025175
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.11678095536473768
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.20555830025876118
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.07653485600760401
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1143338226381443
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.2625369636554434
+  },
+  {
+   "u": "(4, 11, ' went', ' John')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.12207428192204375
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.09378940240125877
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(5, 0, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.22204491652822061
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.06292929029987722
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.11464517863725736
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.06547034933779676
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.07417255779045417
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(5, 8, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.06250041746069399
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.12892628925479904
+  },
+  {
+   "u": "(4, 3, ' went', ' and')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.07969392698944971
+  },
+  {
+   "u": "(4, 6, ' and', ' Mary')",
+   "v": "(5, 0, ' John', ' and')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.2718108682020504
+  },
+  {
+   "u": "(4, 7, ' went', ' went')",
+   "v": "(5, 5, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.1766883134841919
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.3136550849522712
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.4686807878157606
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.5603452465587808
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.2950984087236345
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[3]",
+   "weight": 0.05738520622253418
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.1023369051288749
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[7]",
+   "weight": 0.06008666753768921
+  },
+  {
+   "u": "(5, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.02302159124264028
+  },
+  {
+   "u": "(5, 'MLP', ' John', ' John')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.13250500143665156
+  },
+  {
+   "u": "(5, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.08305528387800779
+  },
+  {
+   "u": "(5, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.11417675476397712
+  },
+  {
+   "u": "(5, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61, 3]",
+   "weight": 0.03786812722682953
+  },
+  {
+   "u": "(5, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.0820190236824661
+  },
+  {
+   "u": "(5, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.03681819494318335
+  },
+  {
+   "u": "(5, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[10]",
+   "weight": 0.0368179976940155
+  },
+  {
+   "u": "(5, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[0]",
+   "weight": 0.03905715048313141
+  },
+  {
+   "u": "(5, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[4]",
+   "weight": 0.04500420391559601
+  },
+  {
+   "u": "(5, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "d",
+   "svs_used": "[10]",
+   "weight": 0.02727532386779785
+  },
+  {
+   "u": "(5, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[1]",
+   "weight": 0.0420556515455246
+  },
+  {
+   "u": "(5, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[55]",
+   "weight": 0.02200336754322052
+  },
+  {
+   "u": "(5, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.3239179537668776
+  },
+  {
+   "u": "(5, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.17225381518180194
+  },
+  {
+   "u": "(5, 'MLP', ' went', ' went')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.20767972013896768
+  },
+  {
+   "u": "(5, 0, ' John (1)', ' went')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.050965577363967896
+  },
+  {
+   "u": "(5, 0, ' John (1)', ' went')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 10, ' to (1)', ' John (1)')",
+   "weight": 0.12214379129073102
+  },
+  {
+   "u": "(5, 0, ' John (1)', ' went')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.13915292738679208
+  },
+  {
+   "u": "(5, 0, ' John (1)', ' went')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.10938934362976341
+  },
+  {
+   "u": "(5, 0, ' John (1)', ' went')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.037752871502179014
+  },
+  {
+   "u": "(5, 0, ' John', ' and')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.06228336800848994
+  },
+  {
+   "u": "(5, 10, ' went', ' John')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.06761674076887798
+  },
+  {
+   "u": "(5, 10, ' went', ' and')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.054340950912598676
+  },
+  {
+   "u": "(5, 2, ' went', ' Mary')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.03919723629951477
+  },
+  {
+   "u": "(5, 2, ' went', ' Mary')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.07835032989001729
+  },
+  {
+   "u": "(5, 4, ' John (1)', ',')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.06994563341140747
+  },
+  {
+   "u": "(5, 4, ' John (1)', ',')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.201870822614474
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.1478595032006897
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('s', 7, 3, ' to (1)', ' gave')",
+   "weight": 0.22298942708630154
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.2624571550715696
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[4, 16]",
+   "weight": 0.08121246099472046
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[2, 7, 42]",
+   "weight": 0.12688089907169342
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 10, 0, ' to (1)', ' Mary')",
+   "weight": 0.8899175864483473
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.39467949448517187
+  },
+  {
+   "u": "(5, 5, ' John (1)', ' went')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.4059939492376617
+  },
+  {
+   "u": "(5, 5, ' gave', 'When')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.28488729176661254
+  },
+  {
+   "u": "(5, 8, ' John (1)', ' went')",
+   "v": "(6, 0, ' gave', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.2130054942701567
+  },
+  {
+   "u": "(5, 8, ' John (1)', ' went')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.14002741050948384
+  },
+  {
+   "u": "(5, 8, ' John (1)', ' went')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.025720596313476562
+  },
+  {
+   "u": "(5, 8, ' gave', 'When')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.13183749527993707
+  },
+  {
+   "u": "(5, 8, ' went', 'When')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.20222993647602897
+  },
+  {
+   "u": "(5, 8, ' went', 'When')",
+   "v": "(6, 3, ' John (1)', ' went')",
+   "type": "v",
+   "svs_used": "('s', 7, 9, ' to (1)', ' John (1)')",
+   "weight": 0.07879518478475223
+  },
+  {
+   "u": "(5, 9, ' John (1)', ' and')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.15888896691757992
+  },
+  {
+   "u": "(5, 9, ' John (1)', 'When')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.08029838023675566
+  },
+  {
+   "u": "(5, 9, ' to (1)', 'When')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[4]",
+   "weight": 0.05992560088634491
+  },
+  {
+   "u": "(6, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[4]",
+   "weight": 0.08860599994659424
+  },
+  {
+   "u": "(6, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.07356922164563819
+  },
+  {
+   "u": "(6, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.05703425407409668
+  },
+  {
+   "u": "(6, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.12964982032393024
+  },
+  {
+   "u": "(6, 'MLP', ' John', ' John')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "s",
+   "svs_used": "[3, 5]",
+   "weight": 0.04131852090358734
+  },
+  {
+   "u": "(6, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.070378329638254
+  },
+  {
+   "u": "(6, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.06317962932296617
+  },
+  {
+   "u": "(6, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.06749573450859553
+  },
+  {
+   "u": "(6, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.048229873180389404
+  },
+  {
+   "u": "(6, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.07554818715223417
+  },
+  {
+   "u": "(6, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[4]",
+   "weight": 0.06219407916069031
+  },
+  {
+   "u": "(6, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "d",
+   "svs_used": "[0]",
+   "weight": 0.09192025661468506
+  },
+  {
+   "u": "(6, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[0]",
+   "weight": 0.08141586184501648
+  },
+  {
+   "u": "(6, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "d",
+   "svs_used": "[3]",
+   "weight": 0.05996131896972656
+  },
+  {
+   "u": "(6, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[7, 5, 1, 2, 31]",
+   "weight": 0.24072574079036713
+  },
+  {
+   "u": "(6, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[34]",
+   "weight": 0.01989513635635376
+  },
+  {
+   "u": "(6, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[47, 19]",
+   "weight": 0.03311063349246979
+  },
+  {
+   "u": "(6, 0, ' gave', ' John (1)')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.09604930877685547
+  },
+  {
+   "u": "(6, 0, ' gave', ' John (1)')",
+   "v": "(7, 3, ' to (1)', ' gave')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.2691411353172991
+  },
+  {
+   "u": "(6, 1, ' John', ' and')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "v",
+   "svs_used": "('d', 9, 6, ' to (1)', ' Mary')",
+   "weight": 0.07985259544665899
+  },
+  {
+   "u": "(6, 3, ' John (1)', ' went')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[0]",
+   "weight": 0.04120606184005737
+  },
+  {
+   "u": "(6, 3, ' John (1)', ' went')",
+   "v": "(7, 9, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 8, 6, ' to (1)', ' John (1)')",
+   "weight": 0.17950856446818989
+  },
+  {
+   "u": "(6, 3, ' John (1)', ' went')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[2]",
+   "weight": 0.06781679391860962
+  },
+  {
+   "u": "(7, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[1, 7]",
+   "weight": 0.05696648359298706
+  },
+  {
+   "u": "(7, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "v",
+   "svs_used": "('d', 9, 9, ' to (1)', ' Mary')",
+   "weight": 0.06954735463032617
+  },
+  {
+   "u": "(7, 'MLP', ' John (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "s",
+   "svs_used": "[38, 8]",
+   "weight": 0.05537930130958557
+  },
+  {
+   "u": "(7, 'MLP', ' John', ' John')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "s",
+   "svs_used": "[10, 5, 3]",
+   "weight": 0.07380540668964386
+  },
+  {
+   "u": "(7, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[4]",
+   "weight": 0.022777020931243896
+  },
+  {
+   "u": "(7, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.08640407450324185
+  },
+  {
+   "u": "(7, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.10739317643836893
+  },
+  {
+   "u": "(7, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[1]",
+   "weight": 0.019722506403923035
+  },
+  {
+   "u": "(7, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.08241657801755296
+  },
+  {
+   "u": "(7, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.11266447969887662
+  },
+  {
+   "u": "(7, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[4]",
+   "weight": 0.04936167597770691
+  },
+  {
+   "u": "(7, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[7, 8]",
+   "weight": 0.06786961853504181
+  },
+  {
+   "u": "(7, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 3, ' to (1)', ' John')",
+   "type": "d",
+   "svs_used": "[11]",
+   "weight": 0.0485067218542099
+  },
+  {
+   "u": "(7, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[5, 1, 7, 38]",
+   "weight": 0.1884673535823822
+  },
+  {
+   "u": "(7, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[6, 1, 17, 60, 34]",
+   "weight": 0.1318390667438507
+  },
+  {
+   "u": "(7, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[19, 30, 48]",
+   "weight": 0.0737321674823761
+  },
+  {
+   "u": "(7, 3, ' to (1)', ' gave')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[4]",
+   "weight": 0.030639931559562683
+  },
+  {
+   "u": "(7, 9, ' to (1)', ' John (1)')",
+   "v": "(8, 10, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[1]",
+   "weight": 0.05734753608703613
+  },
+  {
+   "u": "(7, 9, ' to (1)', ' John (1)')",
+   "v": "(8, 6, ' to (1)', ' John (1)')",
+   "type": "d",
+   "svs_used": "[7]",
+   "weight": 0.062338024377822876
+  },
+  {
+   "u": "(8, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[63]",
+   "weight": 0.02683839201927185
+  },
+  {
+   "u": "(8, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.06008521534260591
+  },
+  {
+   "u": "(8, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 10, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.06478564641925721
+  },
+  {
+   "u": "(8, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[6, 61]",
+   "weight": 0.0756092369556427
+  },
+  {
+   "u": "(8, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.09641811335426355
+  },
+  {
+   "u": "(8, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "s",
+   "svs_used": "[61]",
+   "weight": 0.05814439058303833
+  },
+  {
+   "u": "(8, 'MLP', ' Mary', ' Mary')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.09297396466714418
+  },
+  {
+   "u": "(8, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[6]",
+   "weight": 0.029139786958694458
+  },
+  {
+   "u": "(8, 'MLP', ' to (1)', ' to (1)')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[48]",
+   "weight": 0.012697845697402954
+  },
+  {
+   "u": "(8, 10, ' to (1)', ' John (1)')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[59, 18]",
+   "weight": 0.0396958589553833
+  },
+  {
+   "u": "(8, 3, ' to (1)', ' John')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[6]",
+   "weight": 0.01488998532295227
+  },
+  {
+   "u": "(8, 6, ' to (1)', ' John (1)')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[4]",
+   "weight": 0.0561976432800293
+  },
+  {
+   "u": "(8, 6, ' to (1)', ' John (1)')",
+   "v": "(9, 6, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[6, 1]",
+   "weight": 0.04922902584075928
+  },
+  {
+   "u": "(8, 6, ' to (1)', ' John (1)')",
+   "v": "(9, 9, ' to (1)', ' Mary')",
+   "type": "d",
+   "svs_used": "[0, 47]",
+   "weight": 0.05261385440826416
+  },
+  {
+   "u": "(9, 'MLP', ' Mary', ' Mary')",
+   "v": "(10, 0, ' to (1)', ' Mary')",
+   "type": "v",
+   "svs_used": "('root', 'Logit direction', ' to (1)')",
+   "weight": 0.044194563800405866
+  },
+  {
+   "u": "(9, 6, ' to (1)', ' Mary')",
+   "v": "('Logit direction', ' to (1)')",
+   "type": "d",
+   "svs_used": null,
+   "weight": 1.2590365409851074
+  },
+  {
+   "u": "(9, 9, ' to (1)', ' Mary')",
+   "v": "('Logit direction', ' to (1)')",
+   "type": "d",
+   "svs_used": null,
+   "weight": 1.077042579650879
+  }
+ ]
+}

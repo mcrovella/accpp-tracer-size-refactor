@@ -100,7 +100,9 @@ from .value import (
     compress,
     greedy_select,
     head_input_components,
+    orthonormal_basis,
     raw_reader,
+    sum_operators,
     value_operator,
 )
 
@@ -184,9 +186,15 @@ class _Group:
     coords: list | None = None                       # the reader's singular vectors (heads); None for roots
     sink: Callable | None = None                     # flow mode: push into the global schedule instead
     pending: int = 0                                 # flow mode: members still in the global schedule
+    signal: tuple | None = None                      # per-signal value tracing: the signal the group serves
+
+    @property
+    def path(self) -> tuple:
+        """Reader path in the node names: (step,), or (signal, step) for one signal of a firing's value."""
+        return (self.step,) if self.signal in (None, self.step) else (self.signal, self.step)
 
     def node(self, layer: int) -> tuple:
-        return (layer, "MLP", self.tok, self.tok, (self.step,))
+        return (layer, "MLP", self.tok, self.tok, self.path)
 
     def push(self, layer: int) -> None:
         if layer not in self.queued:
@@ -232,7 +240,13 @@ class MLPExpander:
         if self._flow_mode and deferred is None:
             raise ValueError("min_flow / value_inputs: the tracer did not defer head recursion")
         self._child_ops: dict = {}      # expanded MLP node -> reader operator of its inputs (raw residual)
-        self._value_ops: dict = {}      # value-traced firing -> reader operator of its value inputs
+        # value-traced firing -> reader operator of its value inputs; with per_signal
+        # (firing, signal) -> (coordinates of the signal, operator)
+        self._value_ops: dict = {}
+        self._per_signal = self.vopts is not None and self.vopts.per_signal
+        self._mlp_signal: dict = {}     # expanded MLP node -> (signal, coordinates of _child_ops' columns)
+        self._edge_flow: dict = {}      # (u, v, key) -> root flow passed along the edge
+        self._signal_flow: dict = {}    # value-traced firing -> {signal: root flow through the firing}
         self._head_inputs: OrderedDict = OrderedDict()
         self.n_value_traced = 0
         self._vcap_warned = False
@@ -546,8 +560,8 @@ class MLPExpander:
         G, o = self.G, self.opts
         pending = sorted((n for n in G.nodes if is_mlp_node(n) and len(n) == 4),
                          key=lambda n: (-n[0], repr(n)))
-        new: dict = {}          # step -> [(N, svs or None)]
-        reader_of: dict = {}    # step -> X
+        new: dict = {}          # reader path -> [(N, svs or None)]; the path is (step,), or
+        reader_of: dict = {}    # (signal, step) for one signal of a firing's value; path -> X
         for N in pending:
             for _, X, key, data in sorted(G.out_edges(N, keys=True, data=True), key=lambda e: repr(e[1])):
                 hs = self._head_step_svs(X, data)
@@ -555,7 +569,9 @@ class MLPExpander:
                 step, svs = hs if hs is not None else ((("v",) if is_v else ("root",)) + tuple(X), None)
                 # An MLP has no source token; ACC++ can label one with a source slot. Normalize, so
                 # one MLP at one position is one node of its reader's DAG.
-                occ = (N[0], "MLP", N[2], N[2], (step,))
+                signal = data.get("for_signal") if is_v else None
+                path = (step,) if signal is None else (signal, step)
+                occ = (N[0], "MLP", N[2], N[2], path)
                 G.add_edge(occ, X, **dict(data))
                 G.remove_edge(N, X, key)
                 leaf = ("leaf (MLP 0)" if N[0] == 0 and not o.expand_mlp0
@@ -567,22 +583,24 @@ class MLPExpander:
                         and (self.root_readers.get(X) is None or not o.expand_seed_mlps)):
                     leaf = "leaf (no reader operator)"
                 if leaf:
-                    self._record(occ, None, leaf, [step], dict(path=repr((step,)), n_paths=1, direct=True))
+                    self._record(occ, None, leaf, [step], dict(path=repr(path), n_paths=1, direct=True))
                     continue
-                new.setdefault(step, []).append((N, svs))
-                reader_of[step] = X
+                new.setdefault(path, []).append((N, svs))
+                reader_of[path] = X
             if G.degree(N) == 0:
                 G.remove_node(N)
-        for step, items in new.items():
-            if step in self._ps_steps:
+        for path, items in new.items():
+            step = path[-1]
+            if path in self._ps_steps:
                 raise RuntimeError(f"path-summed MLP expansion: reader {step} gained direct MLP reads "
                                    f"after its group was built")
-            self._ps_steps.add(step)
-            X = reader_of[step]
+            self._ps_steps.add(path)
+            X = reader_of[path]
             pos = self.token_to_idx[items[0][0][2]]
             assert all(self.token_to_idx[N[2]] == pos for N, _ in items)
             g = _Group(step=step, pos=pos, tok=items[0][0][2],
-                       sink=self._group_sink if self._flow_mode else None)
+                       sink=self._group_sink if self._flow_mode else None,
+                       signal=path[0] if len(path) == 2 or step[0] != "v" else None)
             if step[0] in ("d", "s"):
                 union = sorted({i for _, svs in items for i in svs})
                 g.coords = union
@@ -598,7 +616,10 @@ class MLPExpander:
                 for layer, mask in masks.items():
                     g.direct[layer] = WU * mask[None, :]
             elif step[0] == "v":
-                op = self._value_ops[X]
+                if g.signal is None:
+                    op = self._value_ops[X]
+                else:
+                    g.coords, op = self._value_ops[X, g.signal]
                 for N, _ in items:
                     g.direct[N[0]] = op
             else:
@@ -636,7 +657,7 @@ class MLPExpander:
             if layer not in g.queued and not read_directly:   # a direct leaf keeps its leaf record
                 best = max(pb, key=lambda x: max(abs(x[1]), abs(x[2])))
                 self._record(node, None, "pruned", [("mlp", p) for p, *_ in pb],
-                             dict(path=repr((g.step,)), traced_share_linear=best[1],
+                             dict(path=repr(g.path), traced_share_linear=best[1],
                                   traced_share_real=best[2], reader_svs=g.coords))
         g.recs.clear()
 
@@ -664,22 +685,37 @@ class MLPExpander:
         """Split node's flow over its in-edges in proportion to |weight| (parallel edges summed).
 
         A firing with value inputs passes ``ValueInputOptions.flow_share`` of its flow to them
-        and the rest to its query/key inputs, each group split in proportion to |weight|."""
+        and the rest to its query/key inputs, each group split in proportion to |weight|. With
+        ``per_signal`` the value part of each signal's flow goes to that signal's value inputs."""
         f = self._flow.get(node, 0.0)
         if f == 0.0:
             return
-        wq: dict = defaultdict(float)
-        wv: dict = defaultdict(float)
-        for u, _, d in self.G.in_edges(node, data=True):
-            (wv if d.get("type") == "v" else wq)[u] += abs(float(d.get("weight", 0.0)))
-        zq, zv = sum(wq.values()), sum(wv.values())
-        if zq <= 0 and zv <= 0:
+        wq: dict = {}
+        wv: dict = defaultdict(dict)         # signal (None if stacked) -> edge -> |weight|
+        for u, _, k, d in self.G.in_edges(node, keys=True, data=True):
+            (wv[d.get("for_signal")] if d.get("type") == "v" else wq)[u, k] = abs(float(d.get("weight", 0.0)))
+        wv = {S: w for S, w in wv.items() if sum(w.values()) > 0}
+        zq = sum(wq.values())
+        if zq <= 0 and not wv:
             return
-        alpha = (self.vopts.flow_share if zq > 0 else 1.0) if zv > 0 else 0.0
-        for w, z, share in ((wq, zq, 1.0 - alpha), (wv, zv, alpha)):
-            if z > 0 and share > 0:
-                for u, x in w.items():
-                    self._flow[u] += f * share * x / z
+        if self._per_signal and wv:
+            # each signal's flow is split; the flow of signals not value-traced goes to query / key
+            fs = {S: self._signal_flow[node].get(S, 0.0) for S in wv}
+            tot = sum(fs.values())
+            if zq > 0:
+                parts = [(wv[S], self.vopts.flow_share * x) for S, x in fs.items()]
+            else:
+                parts = [(wv[S], f * x / tot if tot > 0 else f / len(fs)) for S, x in fs.items()]
+        else:
+            parts = [(w, f * (self.vopts.flow_share if zq > 0 else 1.0)) for w in wv.values()]
+        if zq > 0:
+            parts.append((wq, f - sum(x for _, x in parts)))
+        for w, share in parts:
+            z = sum(w.values())
+            if share > 0:
+                for (u, k), x in w.items():
+                    self._edge_flow[u, node, k] = share * x / z
+                    self._flow[u] += share * x / z
 
     # ------------------------------------------------------------------ value inputs
     def _attn_threshold(self, dest: int) -> float:
@@ -698,6 +734,42 @@ class MLPExpander:
         if len(self._head_inputs) > _HEAD_INPUT_CACHE:
             self._head_inputs.popitem(last=False)
         return O
+
+    def value_edge_operator(self, X, data) -> Tensor | None:
+        """Reader operator (raw residual at the source of firing ``X``) of a value edge into it."""
+        if data.get("for_signal") is None:
+            return self._value_ops.get(X)
+        return self._value_ops.get((X, data["for_signal"]), (None, None))[1]
+
+    def _signal_readers(self, node, pos: int) -> tuple[dict, dict]:
+        """The signals that firing ``node`` serves: {signal: (coordinates, operator)} (raw residual
+        at pos, summed over the paths to the signal) and {signal: root flow through the firing}."""
+        items: dict = defaultdict(list)
+        flows: dict = defaultdict(float)
+        for _, X, key, data in self.G.out_edges(node, keys=True, data=True):
+            kind = data.get("type")
+            S = None
+            if kind == "v":
+                S = data.get("for_signal")
+                coords, op = self._value_ops.get((X, S), (None, None))
+            elif kind == "m":
+                S, coords = self._mlp_signal.get(X, (None, None))
+                op = self._child_ops.get(X)
+            elif X in self.root_readers:
+                S, coords, op = ("root",) + tuple(X), [0], self.root_readers[X].float().reshape(-1, 1)
+            else:
+                hs = self._head_step_svs(X, data)
+                if hs is not None:
+                    S, coords = hs
+                    op = head_reader_operator(
+                        self.model, self.config, self.cache, self.prompt_idx, self.tr.U, self.tr.VT,
+                        self.tr.W_Q_pinv, self.tr.W_K_pinv, self.tr._rotation_stack(pos + 1),
+                        S[1], S[2], S[0], coords, pos, self.center).float()
+            if S is None or op is None:
+                continue
+            items[S].append((coords, op))
+            flows[S] += self._edge_flow.get((node, X, key), 0.0)
+        return {S: sum_operators(x) for S, x in items.items()}, flows
 
     def _value_readers(self, node, pos: int) -> list:
         """Operators (raw residual at pos, D x r) of every reader of firing ``node``."""
@@ -723,9 +795,97 @@ class MLPExpander:
                 ops.append(op)
         return ops
 
-    def _trace_value(self, f: tuple, node, defer: list) -> None:
-        """Select the value inputs of firing f = (layer, head, dest, src); see accpp_tracer.value."""
+    def _value_cap(self) -> bool:
+        """Count one value trace; False (and warn once) if the cap is reached."""
+        if self.n_value_traced >= self.vopts.max_traces:
+            if not self._vcap_warned:
+                warnings.warn(f"value inputs reached max_traces={self.vopts.max_traces}; remaining firings "
+                              f"are not value-traced.", UserWarning)
+                self._vcap_warned = True
+            return False
+        self.n_value_traced += 1
+        return True
+
+    def _add_value_edges(self, node, l: int, s: int, O, sel: list, shares: list, Q: Tensor, defer: list,
+                         rows: dict, **attrs) -> int:
+        """Edges from the selected components to firing ``node``; returns how many have unmapped tokens.
+        ``Q``: orthonormal basis (raw residual at s, cpu) of what the edges read; ``rows``: cached outputs."""
         vo, H = self.vopts, self.H
+        s_ln1 = self.cache[f"blocks.{l}.ln1.hook_scale"][self.prompt_idx, s].float()
+        n_unmapped = 0
+        for rank, (i, share) in enumerate(zip(sel, shares)):
+            cid = O.ids[i]
+            u = self._component_node(cid, s)
+            if u is None:
+                n_unmapped += 1
+                continue
+            status = None
+            if abs(share) < vo.tau:
+                status = "pruned"
+            elif not vo.recurse:
+                status = "not traced"
+            elif vo.bos_leaf and cid[1] < H and cid[2] == 0:
+                status = "leaf (BOS)"
+            extra = dict(attrs) if status is None else dict(attrs, child_decision=status)
+            if i not in rows:
+                rows[i] = (O[i] * s_ln1).detach().cpu()
+            self.G.add_edge(u, node, weight=share, type="v", color=V_EDGE_COLOR, rank=rank,
+                            signal=Q @ (Q.T @ rows[i]), signal_flavor="raw", **extra)
+            if cid[1] < H:
+                if "attn_weight" not in self.G.nodes[u]:
+                    self.G.nodes[u]["attn_weight"] = self.cache[f"blocks.{cid[0]}.attn.hook_pattern"][
+                        self.prompt_idx, cid[1], s, cid[2]].item()
+                if status is None:
+                    defer.append((cid[0], cid[1], s, cid[2]))
+        return n_unmapped
+
+    def _trace_value_signals(self, f: tuple, node, defer: list, thr: float) -> None:
+        """Value inputs of firing f, one selection per downstream signal with flow >= thr."""
+        vo = self.vopts
+        l, h, d, s = f
+        ops, flows = self._signal_readers(node, d)
+        if not ops:
+            self.G.nodes[node]["value_trace"] = dict(decision="leaf (no reader operator)")
+            return
+        todo = [S for S in sorted(ops, key=lambda S: (-flows[S], repr(S))) if flows[S] >= thr]
+        todo = [S for S in todo if self._value_cap()]
+        rec = dict(decision="traced" if todo else "leaf (flow or trace cap)", n_signals=len(ops),
+                   n_signals_traced=0, signals=[])
+        self.G.nodes[node]["value_trace"] = rec
+        if not todo:
+            return
+        O = self._head_input(l, s)
+        M = value_operator(self.model, self.config, self.cache, self.prompt_idx, l, h, d, s,
+                           torch.cat([ops[S][1] for S in todo], dim=1))
+        t_all = (O @ M).cpu()
+        W = raw_reader(M, self.cache[f"blocks.{l}.ln1.hook_scale"][self.prompt_idx, s], self.center)
+        rows: dict = {}
+        self._signal_flow[node] = {}
+        j = 0
+        for S in todo:
+            coords = ops[S][0]
+            cols = slice(j, j + len(coords))
+            j += len(coords)
+            t = t_all[:, cols]
+            T = t.sum(0)
+            if not T.norm() > 0:
+                continue
+            sel, res = greedy_select(t, vo.eps, vo.k_max)
+            self._value_ops[node, S] = (coords, W[:, cols].clone())
+            self._signal_flow[node][S] = flows[S]
+            Q = orthonormal_basis(W[:, cols].cpu())
+            r2 = T.norm().item() ** 2
+            n_unmapped = self._add_value_edges(node, l, s, O, sel, [float(t[i] @ T) / r2 for i in sel], Q,
+                                               defer, rows, for_signal=S)
+            rec["signals"].append(dict(signal=S, flow=flows[S], rank=int(Q.shape[1]), R_value=res,
+                                       n_selected=len(sel), n_unmapped=n_unmapped, T_norm=T.norm().item()))
+        rec.update(n_signals_traced=len(rec["signals"]), n_candidates=len(O),
+                   rank=max((x["rank"] for x in rec["signals"]), default=0),
+                   R_value=max((x["R_value"] for x in rec["signals"]), default=0.0))
+
+    def _trace_value(self, f: tuple, node, defer: list, thr: float = 0.0) -> None:
+        """Select the value inputs of firing f = (layer, head, dest, src); see accpp_tracer.value."""
+        vo = self.vopts
         l, h, d, s = f
         if node is None or node not in self.G or l == 0 or d == 0 or s > d:
             return
@@ -735,18 +895,16 @@ class MLPExpander:
         a = self.cache[f"blocks.{l}.attn.hook_pattern"][self.prompt_idx, h, d, s].item()
         if a < self._attn_threshold(d):          # ACC++ does not expand this firing either
             return
+        if vo.per_signal:
+            self._trace_value_signals(f, node, defer, thr)
+            return
         ops = self._value_readers(node, d)
         if not ops:
             self.G.nodes[node]["value_trace"] = dict(decision="leaf (no reader operator)")
             return
-        if self.n_value_traced >= vo.max_traces:
-            if not self._vcap_warned:
-                warnings.warn(f"value inputs reached max_traces={vo.max_traces}; remaining firings "
-                              f"are not value-traced.", UserWarning)
-                self._vcap_warned = True
+        if not self._value_cap():
             self.G.nodes[node]["value_trace"] = dict(decision="leaf (trace cap)")
             return
-        self.n_value_traced += 1
         WT = compress(torch.cat(ops, dim=1))
         M = value_operator(self.model, self.config, self.cache, self.prompt_idx, l, h, d, s, WT)
         O = self._head_input(l, s)
@@ -758,29 +916,8 @@ class MLPExpander:
                                            self.center)
         rec = dict(decision="traced", R_value=res, n_selected=len(sel), n_candidates=len(O),
                    n_readers=len(ops), rank=int(WT.shape[1]), T_norm=T.norm().item())
-        n_unmapped = 0
-        for rank, i in enumerate(sel):
-            cid = O.ids[i]
-            u = self._component_node(cid, s)
-            if u is None:
-                n_unmapped += 1
-                continue
-            share = float(t[i] @ T) / r2
-            status = None
-            if abs(share) < vo.tau:
-                status = "pruned"
-            elif not vo.recurse:
-                status = "not traced"
-            elif vo.bos_leaf and cid[1] < H and cid[2] == 0:
-                status = "leaf (BOS)"
-            extra = {} if status is None else dict(child_decision=status)
-            self.G.add_edge(u, node, weight=share, type="v", color=V_EDGE_COLOR, rank=rank, **extra)
-            if cid[1] < H:
-                if "attn_weight" not in self.G.nodes[u]:
-                    self.G.nodes[u]["attn_weight"] = self.cache[f"blocks.{cid[0]}.attn.hook_pattern"][
-                        self.prompt_idx, cid[1], s, cid[2]].item()
-                if status is None:
-                    defer.append((cid[0], cid[1], s, cid[2]))
+        n_unmapped = self._add_value_edges(node, l, s, O, sel, [float(t[i] @ T) / r2 for i in sel],
+                                           orthonormal_basis(self._value_ops[node].cpu()), defer, {})
         if n_unmapped:
             rec["n_unmapped"] = n_unmapped
         self.G.nodes[node]["value_trace"] = rec
@@ -833,7 +970,7 @@ class MLPExpander:
                 self.tr._trace_recursive(self.cache, self.idx_to_token, self.G, self.is_traced,
                                          self.prompt_idx, *f, self.thresh, self.signals, defer=defer)
                 if self.vopts is not None:
-                    self._trace_value(f, node, defer)
+                    self._trace_value(f, node, defer, thr)
                 self._convert_pending_ps()
                 for x in defer:
                     self._push_head(x)
@@ -847,7 +984,7 @@ class MLPExpander:
                     direct = any(d.get("type") != "m" for *_, d in self.G.out_edges(node, data=True))
                     self._record(node, None, "leaf (flow)",
                                  ([g.step] if direct else []) + [("mlp", p) for p in parents],
-                                 dict(path=repr((g.step,)), n_paths=g.n_paths[layer],
+                                 dict(path=repr(g.path), n_paths=g.n_paths[layer],
                                       n_parents=len(parents), direct=direct, reader_svs=g.coords))
                     n_mlp_pruned += 1
                 else:
@@ -864,7 +1001,9 @@ class MLPExpander:
         if self.vopts is not None:
             ev = [d for *_, d in self.G.edges(data=True) if d.get("type") == "v"]
             self.G.graph["value_inputs"] = dict(
-                firings_value_traced=self.n_value_traced, value_edges=len(ev),
+                firings_value_traced=len({v for _, v, d in self.G.edges(data=True) if d.get("type") == "v"})
+                if self._per_signal else self.n_value_traced,
+                signals_value_traced=self.n_value_traced, value_edges=len(ev),
                 value_edges_not_followed=sum(1 for d in ev if d.get("child_decision") is not None),
                 options=dict(vars(self.vopts)))
 
@@ -949,7 +1088,7 @@ class MLPExpander:
         parents = g.parents.get(layer, [])
         direct = any(d.get("type") != "m" for *_, d in self.G.out_edges(occ, data=True))
         readers = ([g.step] if direct else []) + [("mlp", p) for p in parents]
-        meta = dict(path=repr((g.step,)), n_paths=g.n_paths[layer], n_parents=len(parents), direct=direct,
+        meta = dict(path=repr(g.path), n_paths=g.n_paths[layer], n_parents=len(parents), direct=direct,
                     reader_svs=g.coords)
         if layer == 0 and not o.expand_mlp0:
             self._record(occ, None, "leaf (MLP 0)", readers, meta)
@@ -1006,6 +1145,9 @@ class MLPExpander:
             self._finish_head_input(h, occ, pos)
         WT_child = child_operator(tr, rec.ln2_scale, self.center)
         self._child_ops[occ] = WT_child
+        if g.signal is not None:
+            self._mlp_signal[occ] = (g.signal, g.coords if g.coords is not None else [0])
+            self.G.nodes[occ]["for_signal"] = g.signal
         for k in kids:
             kl = k["layer"]
             self.G.edges[k["node"], occ, max(self.G[k["node"]][occ])]["child_decision"] = k["status"]

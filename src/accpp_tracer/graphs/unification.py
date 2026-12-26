@@ -24,7 +24,8 @@ def combine_prompt_graphs(
     Merges edges across prompts, accumulating weights and tracking which
     prompts each edge appeared in. Parallel edges between the same pair of
     nodes are told apart by their ``type`` (``"d"``, ``"s"``, or ``"m"`` for
-    MLP-input edges): edges with the same ``(u, v, type)`` are merged.
+    MLP-input edges): edges with the same ``(u, v, type)`` are merged. Value
+    edges (``"v"``) of different downstream signals (``for_signal``) stay apart.
 
     MLP occurrences from per-reader MLP expansion are 5-tuple nodes
     ``(layer, "MLP", tok, tok, reader_path)``. By default they are kept: an
@@ -52,7 +53,7 @@ def combine_prompt_graphs(
     counted once.
     """
     G_combined = nx.MultiDiGraph()
-    index: dict[tuple, int] = {}   # (u, v, type) -> key in G_combined
+    index: dict[tuple, int] = {}   # (u, v, type, for_signal) -> key in G_combined
     mapn = _collapse if collapse_mlp_occurrences else (lambda n: n)
 
     for prompt_id, G_curr in enumerate(graphs):
@@ -61,7 +62,7 @@ def combine_prompt_graphs(
         seen_here: dict[tuple, int] = {}
         for u0, v0, data in G_curr.edges(data=True):
             u, v = mapn(u0), mapn(v0)
-            k = (u, v, data.get("type"))
+            k = (u, v, data.get("type"), data.get("for_signal"))
             if k in seen_here:
                 # Same (u, v, type) twice in one prompt (collapsed MLP
                 # occurrences): sum the weights, count the prompt once.

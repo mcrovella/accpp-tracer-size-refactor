@@ -23,6 +23,28 @@ component's edge weight is its share ``t_c . T / ||T||^2``.
 The firing then becomes a reader of its value inputs through
 ``W_v^T = C M / s_ln1`` (raw residual at ``s``), so value inputs compose along
 chains of value edges, as MLP operators do (``MLPExpansionOptions``).
+
+One trace per downstream signal (``ValueInputOptions.per_signal``, the default)
+------------------------------------------------------------------------------
+A single trace of the stacked readers is not narrow: every reader adds its own few
+directions, ``W`` grows along value chains, and ``M`` soon fills the head's OV rank.
+But each *signal* that tracing starts from is low-dimensional: one side of one head
+firing (``("d" | "s", layer, head, dest, src)``: the singular vectors ACC++ selected
+there) or the objective (``("root", ...)``: one direction). So a firing's value is
+traced separately for each signal ``S`` it serves:
+
+- ``W_S`` maps the raw residual at ``d`` to the coordinates of ``S``. If ``S`` is
+  reached along several paths (read directly, through an MLP, through the value of
+  another firing), their operators are *summed* in the coordinates of ``S``, as
+  path-summed MLP expansion does, so ``rank W_S <= dim S`` at any depth.
+- ``B_S = C M_S / s_ln1`` (``M_S = A W_V W_O W_S^T``) spans the inputs at ``s`` that
+  produce the part of the firing's output which ``S`` reads. Components are selected
+  for ``S`` alone, and each is read upstream only through ``B_S``.
+
+A value edge then carries ``for_signal`` (``S``), and two nodes can be joined by one
+value edge per signal. In both variants the edge stores its traced signal
+``B (B^T B)^+ B^T o_c`` (``signal``, raw residual at ``s``): the part of the
+component's output ``o_c`` that is read.
 """
 
 from __future__ import annotations
@@ -60,8 +82,13 @@ class ValueInputOptions:
         bos_leaf: Do not value-trace firings that read position 0 (the BOS /
             attention-sink position), and do not trace value inputs that are
             heads reading position 0.
-        max_traces: Cap on the number of firings value-traced (a warning is
-            issued when reached).
+        max_traces: Cap on the number of value traces: firings, or (firing,
+            signal) pairs with ``per_signal`` (a warning is issued when reached).
+        per_signal: Trace a firing's value separately for each downstream
+            signal it serves, so every traced signal stays as low-dimensional
+            as the one it comes from (see the module docstring).
+            ``MLPExpansionOptions.min_flow`` then applies to each signal's flow
+            through the firing. False traces all readers stacked (0.5.0).
     """
 
     eps: float = 0.1
@@ -71,6 +98,7 @@ class ValueInputOptions:
     recurse: bool = True
     bos_leaf: bool = False
     max_traces: int = 20000
+    per_signal: bool = True
 
     def __post_init__(self):
         if not 0 < self.eps < 1:
@@ -192,6 +220,24 @@ def compress(WT: Tensor, rtol: float = 1e-6) -> Tensor:
         S = torch.from_numpy(sv).to(WT.device, WT.dtype)
     k = int((S > rtol * S[0]).sum().item()) if S[0] > 0 else 1
     return U[:, :k] * S[:k]
+
+
+def sum_operators(items: list[tuple[list[int], Tensor]]) -> tuple[list[int], Tensor]:
+    """Sum operators into one signal: ``[(coords, WT)]``, ``WT[:, j]`` reading coordinate ``coords[j]``.
+
+    Returns the union of the coordinates (sorted) and the summed ``D x r`` operator."""
+    union = sorted({c for coords, _ in items for c in coords})
+    col = {c: j for j, c in enumerate(union)}
+    WT = items[0][1].new_zeros(items[0][1].shape[0], len(union))
+    for coords, op in items:
+        WT[:, [col[c] for c in coords]] += op
+    return union, WT
+
+
+def orthonormal_basis(WT: Tensor) -> Tensor:
+    """Orthonormal basis of the column space of ``WT`` (projecting on it is ``B (B^T B)^+ B^T``)."""
+    Q = compress(WT / WT.norm().clamp_min(1e-30))
+    return Q / Q.norm(dim=0, keepdim=True).clamp_min(1e-30)
 
 
 def greedy_select(t: Tensor, eps: float, k_max: int) -> tuple[list[int], float]:

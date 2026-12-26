@@ -393,7 +393,7 @@ class FrozenPruner:
         if _is_firing(v):
             l, h, dp, sp = v[0], v[1], self.l2p[v[2]], self.l2p[v[3]]
             if t == "v":
-                op = X._value_ops.get(v)
+                op = X.value_edge_operator(v, d)
                 return None if op is None else (("v", (l, h, dp, sp)), op)
             if t in ("d", "s") and d.get("svs_used") is not None:
                 svs = d["svs_used"]

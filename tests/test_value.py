@@ -7,7 +7,7 @@ Covers:
   reproduces the readers' coordinates of the firing's real output (up to the
   constant ``b_V`` term); the raw-residual reader is its pullback; compression
   keeps the Gram matrix; the greedy stops at eps or k_max;
-- graphs on GPT-2 IOI, with and without MLP expansion: edge structure, shares,
+- graphs on GPT-2 IOI (readers stacked, ``per_signal=False``), with and without MLP expansion: edge structure, shares,
   value records, root-flow conservation with the value / query-key split, the
   ``tau``, ``recurse``, ``bos_leaf`` and ``min_flow`` options, MLP value inputs
   expanded as their own reader group, probe tracing;
@@ -39,6 +39,7 @@ from test_mlp import REPORT_PROMPT, _run, tiny_gemma, tiny_llama, tiny_parallel 
 
 torch.set_grad_enabled(False)
 
+STACKED = ValueInputOptions(per_signal=False)      # the 0.5.0 variant, tested here; per-signal: test_value_signals.py
 KW = dict(answer_token=" Mary", wrong_token=" John", prepend_bos=False, seeding="linear")
 
 
@@ -52,13 +53,13 @@ def _v_edges(G):
 
 @pytest.fixture(scope="module")
 def gpt2_plain_v(gpt2_tracer):
-    return gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=True, mlp_expansion=False, prune=False)
+    return gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=STACKED, mlp_expansion=False, prune=False)
 
 
 @pytest.fixture(scope="module")
 def gpt2_mlp_v(gpt2_tracer):
     return gpt2_tracer.trace(REPORT_PROMPT, **KW, mlp_expansion=MLPExpansionOptions(min_flow=1e-3),
-                             value_inputs=True, prune=False)
+                             value_inputs=STACKED, prune=False)
 
 
 @pytest.fixture(scope="module")
@@ -88,7 +89,7 @@ def test_options():
 def test_needs_path_summed(gpt2_tracer):
     with pytest.raises(ValueError, match="path_summed"):
         gpt2_tracer.trace(REPORT_PROMPT, **KW, mlp_expansion=MLPExpansionOptions(mode="per_reader", min_flow=None),
-                          value_inputs=True, prune=False)
+                          value_inputs=STACKED, prune=False)
 
 
 def test_off_flags(gpt2_tracer):
@@ -225,8 +226,8 @@ def test_graph_plain(gpt2_model, gpt2_plain_v, report_cache):
 
 def test_flow_split_exact(gpt2_tracer):
     """flow_share=1: query/key inputs of value-traced firings get no flow from them."""
-    G1 = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(flow_share=1.0), mlp_expansion=False, prune=False)
-    G0 = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(flow_share=0.0), mlp_expansion=False, prune=False)
+    G1 = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(per_signal=False, flow_share=1.0), mlp_expansion=False, prune=False)
+    G0 = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(per_signal=False, flow_share=0.0), mlp_expansion=False, prune=False)
     for G in (G0, G1):
         fl = G.graph["flow"]
         assert abs(sum(fl["terminal_flow"].values()) - fl["n_roots"]) < 1e-6
@@ -259,9 +260,9 @@ def test_graph_mlp(gpt2_model, gpt2_mlp_v, report_cache):
 
 def test_size_controls(gpt2_tracer, gpt2_plain_v):
     n_full = gpt2_plain_v.graph["value_inputs"]["firings_value_traced"]
-    G_tau = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(tau=0.2), mlp_expansion=False, prune=False)
-    G_one = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(recurse=False), mlp_expansion=False, prune=False)
-    G_k = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(k_max=2), mlp_expansion=False, prune=False)
+    G_tau = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(per_signal=False, tau=0.2), mlp_expansion=False, prune=False)
+    G_one = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(per_signal=False, recurse=False), mlp_expansion=False, prune=False)
+    G_k = gpt2_tracer.trace(REPORT_PROMPT, **KW, value_inputs=ValueInputOptions(per_signal=False, k_max=2), mlp_expansion=False, prune=False)
     for G in (G_tau, G_one, G_k):
         assert G.graph["value_inputs"]["firings_value_traced"] <= n_full
         assert G.number_of_nodes() <= gpt2_plain_v.number_of_nodes()
@@ -276,7 +277,7 @@ def test_size_controls(gpt2_tracer, gpt2_plain_v):
 
 def test_min_flow_bounds_value(gpt2_tracer):
     Gs = [gpt2_tracer.trace(REPORT_PROMPT, **KW, mlp_expansion=MLPExpansionOptions(min_flow=phi),
-                            value_inputs=True, prune=False) for phi in (1e-2, 1e-3)]
+                            value_inputs=STACKED, prune=False) for phi in (1e-2, 1e-3)]
     n = [G.graph["value_inputs"]["firings_value_traced"] for G in Gs]
     assert n[0] <= n[1]
 
@@ -284,7 +285,7 @@ def test_min_flow_bounds_value(gpt2_tracer):
 def test_bos_leaf(gpt2_tracer):
     G = gpt2_tracer.trace("When Mary and John went to the store, John gave the bottle to",
                           answer_token=" Mary", wrong_token=" John", prepend_bos=True, seeding="linear",
-                          value_inputs=ValueInputOptions(bos_leaf=True), mlp_expansion=False, prune=False)
+                          value_inputs=ValueInputOptions(per_signal=False, bos_leaf=True), mlp_expansion=False, prune=False)
     tok0 = "<|endoftext|>"
     for n in G.nodes:
         rec = G.nodes[n].get("value_trace")
@@ -305,7 +306,7 @@ def test_synthetic_pipeline(request, fixture):
     direction = m.W_U[:, int(logits[0, end].argmax())].detach()
     for mx in (None, MLPExpansionOptions(expand_mlp0=True, min_flow=None)):
         G = tracer.trace_from_cache(cache, direction, end, idx_to_token, ("Logit direction", f"t{end}"),
-                                    attn_weight_thresh=0.05, mlp_expansion=mx, value_inputs=True, prune=False)
+                                    attn_weight_thresh=0.05, mlp_expansion=mx, value_inputs=STACKED, prune=False)
         fl = G.graph["flow"]
         assert abs(sum(fl["terminal_flow"].values()) - fl["n_roots"]) < 1e-6
         assert _v_edges(G)
@@ -317,10 +318,10 @@ def test_probe(gpt2_model, gpt2_tracer, report_cache):
     idx = build_idx_to_token(gpt2_model, tokens)
     io, s = gpt2_model.to_single_token(" Mary"), gpt2_model.to_single_token(" John")
     direction = (gpt2_model.W_U[:, io] - gpt2_model.W_U[:, s]).detach()
-    G = gpt2_tracer.trace_from_probe(cache, direction, 9, end, idx, ("Probe", idx[end]), value_inputs=True, mlp_expansion=False, prune=False)
+    G = gpt2_tracer.trace_from_probe(cache, direction, 9, end, idx, ("Probe", idx[end]), value_inputs=STACKED, mlp_expansion=False, prune=False)
     assert _v_edges(G)
     G2 = gpt2_tracer.trace_from_probe(cache, direction, 9, end, idx, ("Probe", idx[end]),
-                                      mlp_expansion=MLPExpansionOptions(min_flow=1e-2), value_inputs=True, prune=False)
+                                      mlp_expansion=MLPExpansionOptions(min_flow=1e-2), value_inputs=STACKED, prune=False)
     assert _v_edges(G2)
 
 
