@@ -2,7 +2,7 @@
 
 All notable changes to `accpp-tracer` are documented here.
 
-## [Unreleased] (branch `narrow-value-signals`)
+## [0.6.0] - 2026-12-26
 
 ### Changed
 
