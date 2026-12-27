@@ -27,6 +27,63 @@ For exact numerical reproducibility of the paper results, use the pinned environ
 pip install -r requirements.txt
 ```
 
+## How v0.6.0 traces a prompt
+
+This is what `tracer.trace(prompt, answer_token=...)` does with its default settings.
+Each step links to the section with the details.
+
+**Terms**
+- **Objective.** What the trace explains, and the root node of the graph. By default it
+  is the model's log-likelihood of the target token(s).
+- **Firing.** One attention head attending from a destination token `d` to a source
+  token `s`. It has a query input at `d`, and a key input and a value input at `s`.
+- **Signal.** A low-dimensional quantity that upstream components contribute to: the
+  query side or the key side of one head firing (its coordinates along the few
+  singular vectors ACC++ selects), or the objective.
+- **Reader.** Whatever uses a component's output: a head firing, an MLP or the
+  objective. It uses the output through a linear map, its *reader operator*, and only
+  the part that this map does not send to zero is traced upstream.
+- **Flow.** The fraction of the objective that is routed through a node. The objective
+  has flow 1, and each traced node divides its flow among its inputs.
+
+**Steps**
+1. **Find the seeds.** Pick the smallest set of components that accounts for a set
+   fraction (0.8) of the objective
+   ([seeding](#trace-a-single-prompt-level-3-api)).
+2. **Go through the graph from late layers to early ones.** When a node is reached,
+   everything that reads it has already been traced, so its flow is final. Nodes with
+   flow below `min_flow` (0.001) are not traced further
+   ([flow](#flow-ordered-expansion-min_flow)).
+3. **At a head firing, trace the query and key inputs.** Find the components that
+   account for its attention being above the threshold. This is the original ACC++ step,
+   and it is done once per firing: the attention is the same for everything the firing
+   feeds. Firings with attention below the threshold are leaves.
+4. **At the same firing, trace the value input.** Find the components that supply what
+   the firing copies, once for each signal the firing contributes to, because different
+   signals can use different parts of its output
+   ([value inputs](#value-inputs-of-head-firings)).
+5. **At an MLP, trace its input.** Find the components that produce the part of its
+   output that its reader uses, once for each signal of each reader
+   ([MLP expansion](#expanding-mlp-nodes-v040)).
+6. **Prune.** Keep the head and MLP outputs whose traced signals the objective needs,
+   measured by removing each one's signals in a forward pass
+   ([pruning](#frozen-necessity-pruning-default-v050)).
+
+The result is a NetworkX `MultiDiGraph` whose edges point from a component to what
+reads it. The edge attribute `type` says which input it feeds: `"d"` query, `"s"` key,
+`"v"` value, `"m"` MLP input.
+
+Because step 6 is on, steps 3-5 run with tighter settings than the option classes'
+own defaults (for example, value inputs use `eps=0.02`, `k_max=40` instead of 0.1 and
+10). `prune=False` uses the option classes' defaults.
+
+**Further reading.** [`CHANGELOG.md`](CHANGELOG.md) lists what changed in each version.
+Derivations and evaluations are in two reports in
+[mlp-upstream-tracing-accpp](https://github.com/gaabrielfranco/mlp-upstream-tracing-accpp)
+(a private repository; ask the authors for access): `report.pdf` for MLP attribution,
+and `flow_report.pdf` for flow, value inputs, pruning (§12) and one value trace per
+signal (§13).
+
 ## Quick Start
 
 **Defaults since v0.5.0.** Every trace method (`trace`, `trace_from_cache`,
@@ -482,105 +539,95 @@ input too, as a third edge type (`type="v"`):
 from accpp_tracer import ValueInputOptions
 
 G = tracer.trace(prompt, answer_token=" Mary", wrong_token=" John", seeding="linear",
-                 value_inputs=True)                                 # plain ACC++ + value inputs
+                 value_inputs=True, mlp_expansion=False, prune=False)  # plain ACC++ + value inputs
 G = tracer.trace(prompt, answer_token=" Mary", wrong_token=" John", seeding="linear",
                  mlp_expansion=MLPExpansionOptions(min_flow=0.003),  # bounded by root flow
                  value_inputs=ValueInputOptions(tau=0.05))
 ```
 
 **Method.** With the attention pattern and the norm scales frozen (as ACC++
-freezes them), a firing's output is linear in its normalized source residual:
-`A[h,d,s] (z_s W_V + b_V) W_O`.
-- *Readers.* The firing's out-edges in the graph: heads (ACC++'s query- or
-  key-side signal coordinates), the root objective, MLPs (the MLP trace's
-  attribution operator), and the value side of other firings. Their operators
-  are stacked into `W^T`.
-- *Pull back.* `M = A W_V W_O W^T` maps a vector at `s` to the readers'
-  coordinates. `z_s` decomposes exactly into components (embedding, earlier
-  heads with their sources, attention biases, earlier MLPs), so each component
-  contributes `t_c = o_c M`.
-- *Select.* Greedy forward selection picks components until the readers' value
-  signal `T = sum_c t_c` is explained to within `eps` (default 0.1), or
-  `k_max` (10) are chosen. Edge `weight` is the share `t_c . T / |T|^2`, and
-  `rank` is the selection order.
-- *Recurse.* Selected heads are traced in turn (query, key and value). With MLP
-  expansion on, selected MLPs are expanded with the firing as their reader
-  (reader step `("v", *firing)`). The firing reads its value inputs through
-  `C M / s_ln1`, so operators compose along chains of value edges, as MLP
-  operators do.
+freezes them), a firing's output is linear in its normalized source residual `z_s`:
+`A[h,d,s] (z_s W_V + b_V) W_O`. (On Gemma-2 the frozen post-attention norm is included.)
+The firing's value is traced separately for each *signal* `S` it serves, so that only
+the part of the value that `S` uses is followed upstream.
 
-**One trace per downstream signal** (`per_signal=True`, the default). Stacking all
-readers makes the traced space wide: each reader adds its own few directions, and
-along value chains `M` soon fills the head's OV rank. So the steps above run
-separately for each *signal* the firing serves.
+1. *The signal `S`.* `S` is the query side or the key side of one later head firing
+   (`("d" | "s", layer, head, dest, src)`, `"d"` for query and `"s"` for key), or the
+   objective (`("root", ...)`). ACC++ explains each side of a firing by a few singular
+   vectors, so `S` is low-dimensional: `dim S` is the number of selected singular
+   vectors, or 1 for the objective. A firing *serves* `S` if `S` reads its output
+   directly, or if the output reaches `S` through MLPs or the values of other firings.
+   For example, a firing read by the query side of one later head and by the key side
+   of another serves two signals, and its value is traced twice.
+2. *What `S` reads from the output: `W_S`.* If the firing writes `x` (a row vector)
+   into the residual stream at `d`, it contributes `x W_S^T` to the `dim S` coordinates
+   of `S`. Any part of `x` that `W_S` maps to zero contributes nothing to `S`, and is
+   not traced for `S`.
+   - If `S` reads the firing directly, the columns of `W_S^T` are the selected singular
+     vectors of `S`, mapped back to the residual stream (with the frozen norm scale).
+     For the objective there is one column, the objective's direction.
+   - If the output reaches `S` through MLPs or other firings' values, `W_S` is the
+     composition of the linear maps along the way. Several paths to `S` are *summed* in
+     the coordinates of `S`, so `rank W_S <= dim S` at any depth.
+3. *The matching input directions: `B_S`.* `M_S = A W_V W_O W_S^T` pulls `W_S` back
+   through the head's value circuit, from the output at `d` to the normalized input at
+   `s`. In raw residual coordinates this is `B_S = C M_S / s_ln1`, where `C` is the
+   centering of LayerNorm models and `s_ln1` the firing's norm scale at `s`. Its columns
+   span the inputs at `s` that produce the part of the output that `S` reads.
+4. *Select inputs.* The residual stream at `s` is an exact sum of component outputs
+   `o_c` (embedding, earlier heads with their sources, attention biases, earlier MLPs).
+   Each contributes `t_c = o_c B_S` to `S`. Greedy forward selection picks components
+   until their sum explains `T = sum_c t_c` to within `eps`, or `k_max` are chosen. Edge
+   `weight` is the share `t_c . T / |T|^2`, and `rank` is the selection order.
+5. *Recurse.* The selected components are read for `S` only through `B_S`, which plays
+   the role of `W_S` one step upstream. Selected heads are traced in turn (query, key
+   and value). With MLP expansion on, selected MLPs are expanded too.
 
-*What a signal `S` is.* ACC++ explains a head firing's attention score by a few
-singular vectors on its query side and a few on its key side. In that explanation, the
-residual stream matters only through its coordinates along those vectors, so each side
-is a low-dimensional quantity that upstream components contribute to. `S` names one such
-quantity: one side of one later head firing (`("d" | "s", layer, head, dest, src)`,
-`"d"` for query and `"s"` for key), or the objective itself (`("root", ...)`). Its
-dimension `dim S` is the number of selected singular vectors, or 1 for the objective.
-A firing *serves* `S` if its output is read by `S` directly, or reaches it through
-MLPs or the values of other firings. For example, if a
-firing's output is read by the query side of one later head and the key side of
-another, it serves two signals and its value is traced twice.
-
-*What `W_S` is.* `W_S` is the linear map that says how the firing's output
-contributes to `S`: if the firing writes `x` (a row vector) into the residual stream
-at `d`, then `x W_S^T` is its contribution to the `dim S` coordinates of `S`.
-Any part of the output that `W_S` maps to zero contributes nothing to `S`, and is not
-traced for `S`.
-- If the later head reads the firing directly, the columns of `W_S^T` are that head's
-  selected singular vectors, mapped back to the residual stream (with its frozen norm
-  scale). For the objective, `W_S^T` is a single column, the objective's direction.
-- If the output reaches `S` through MLPs or other firings' values, `W_S` is the
-  composition of the linear maps along the way. Several paths to `S` are *summed* in
-  the coordinates of `S`, never stacked, so `rank W_S <= dim S` at any depth.
-
-*From output to input.* `W_S` applies to what the firing writes at `d`. Pulling it
-back through the head's value circuit gives the matching directions at `s`:
-- `B_S = C M_S / s_ln1`, with `M_S = A W_V W_O W_S^T`, spans the inputs at `s` that
-  produce the part of the output that `S` reads (`C` is the centering of LayerNorm
-  models and `s_ln1` the firing's norm scale at `s`). Components are selected for `S`
-  alone and are traced further only through `B_S`.
-- Each value edge has `for_signal` (`S`); two nodes can be joined by one value edge
-  per signal. MLPs read by a firing for `S` are nodes with the reader path
-  `(S, ("v", *firing))`.
-- The query and key inputs of a firing are traced once: they explain its attention,
-  which is the same for every signal.
-
-`per_signal=False` stacks the readers (0.5.0). In both variants a value edge stores
-its traced signal `B (B^T B)^+ B^T o` (`signal`, raw residual, whatever `signals=`
-is): the part of the upstream output `o` that is read.
+The query and key inputs of a firing are traced once, not per signal: they explain its
+attention, which is the same for every signal.
 
 **Schedule and flow.** Value tracing runs in the same global, layer-ordered
 schedule as `min_flow`, so every reader of a firing is known when it is
 traced. Every node gets a root `flow`. A firing passes `flow_share` (default
 0.5) of its flow to its value inputs and the rest to its query/key inputs:
 it needs both its attention and its value. With `min_flow`, firings below the
-threshold are not traced on any side. With `per_signal`, a signal is
-value-traced if its own flow through the firing reaches `min_flow`; the flow of
-the others goes to the query/key inputs.
+threshold are not traced on any side. A signal is value-traced if its own flow
+through the firing reaches `min_flow`; the flow of the others goes to the
+query/key inputs.
 
 **Options** (`ValueInputOptions`):
-- `per_signal` (True): one value trace per downstream signal (above);
+- `eps` (0.1) and `k_max` (10): when the selection of inputs stops. Default pruning
+  replaces them by 0.02 and 40 (`PruneOptions.value_eps`, `value_k_max`);
+- `flow_share` (0.5): the part of a firing's flow passed to its value inputs;
 - `tau` (0): selected inputs with a smaller share keep their edge
   (`child_decision="pruned"`) but are not traced further;
 - `recurse` (True): False adds one level of value inputs only;
 - `bos_leaf` (False): do not value-trace firings that read position 0, and do
   not follow value inputs that are heads reading position 0;
-- `max_traces` (20000): cap on value traces ((firing, signal) pairs with
-  `per_signal`, else firings).
+- `max_traces` (20000): cap on value traces, counted as (firing, signal) pairs;
+- `per_signal` (True): False gives the 0.5.0 method (below).
 
-**Graph contents.** Value-traced firings have `G.nodes[n]["value_trace"]`
-(with `per_signal`: `n_signals` served, `n_signals_traced`, and `signals`, one
-record each with `signal`, `flow`, `rank`, `R_value` (the unexplained fraction)
-and `n_selected`; stacked: `R_value`, `n_selected`, `n_readers`, `rank` of the
-stacked reader operator). `G.graph["value_inputs"]` counts the traced firings
-and the value edges. Without MLP expansion, MLP value inputs are 4-tuple
-leaves. With MLP expansion, value inputs need `mode="path_summed"`.
-`edges_from_graph` (interventions) skips value edges.
+**Graph contents.**
+- Each value edge has `for_signal` (`S`), so two nodes can be joined by one value edge
+  per signal. It stores its traced signal `B (B^T B)^+ B^T o` with `B = B_S` (`signal`,
+  raw residual, whatever `signals=` is): the part of the upstream output `o` that is
+  read.
+- Value-traced firings have `G.nodes[n]["value_trace"]`: `n_signals` served,
+  `n_signals_traced`, and `signals`, one record each with `signal`, `flow`, `rank`,
+  `R_value` (the unexplained fraction) and `n_selected`.
+- An MLP read by a firing for `S` is a node with the reader path
+  `(S, ("v", *firing))`. Without MLP expansion, MLP value inputs are 4-tuple leaves.
+  With MLP expansion, value inputs need `mode="path_summed"`.
+- `G.graph["value_inputs"]` counts the traced firings and the value edges.
+- `edges_from_graph` (interventions) skips value edges.
+
+**Stacked readers** (`per_signal=False`, the 0.5.0 method). A firing's value is traced
+once. The operators of all its readers are placed side by side in one matrix `W^T`,
+which replaces `W_S^T` in the steps above. Each reader adds its own few directions, and
+along chains of value edges the traced space soon fills the head's OV rank, so it is no
+longer narrow. Value edges have no `for_signal`, MLPs have the reader step
+`("v", *firing)`, `value_trace` holds `R_value`, `n_selected`, `n_readers` and `rank`
+for the firing as a whole, and `max_traces` counts firings.
 
 **Size.** Value inputs add the heads that steer other heads through their
 values (for IOI, the duplicate-token and induction heads behind the
