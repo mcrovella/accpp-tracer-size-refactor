@@ -511,15 +511,38 @@ freezes them), a firing's output is linear in its normalized source residual:
 
 **One trace per downstream signal** (`per_signal=True`, the default). Stacking all
 readers makes the traced space wide: each reader adds its own few directions, and
-along value chains `M` soon fills the head's OV rank. So the steps above run once
-for each *signal* the firing serves. A signal is where tracing starts: one side of
-one head firing (`("d" | "s", layer, head, dest, src)`, its selected singular
-vectors) or the objective (`("root", ...)`, one direction).
-- `W_S` holds what `S` reads from the firing, directly or through MLPs and other
-  firings' values. Several paths to `S` are *summed* in the coordinates of `S`,
-  never stacked, so `rank W_S <= dim S` at any depth.
+along value chains `M` soon fills the head's OV rank. So the steps above run
+separately for each *signal* the firing serves.
+
+*What a signal `S` is.* ACC++ explains a head firing's attention score by a few
+singular vectors on its query side and a few on its key side. In that explanation, the
+residual stream matters only through its coordinates along those vectors, so each side
+is a low-dimensional quantity that upstream components contribute to. `S` names one such
+quantity: one side of one later head firing (`("d" | "s", layer, head, dest, src)`,
+`"d"` for query and `"s"` for key), or the objective itself (`("root", ...)`). Its
+dimension `dim S` is the number of selected singular vectors, or 1 for the objective.
+A firing *serves* `S` if its output is read by `S` directly, or reaches it through
+MLPs or the values of other firings. For example, if a
+firing's output is read by the query side of one later head and the key side of
+another, it serves two signals and its value is traced twice.
+
+*What `W_S` is.* `W_S` is the linear map that says how the firing's output
+contributes to `S`: if the firing writes `x` (a row vector) into the residual stream
+at `d`, then `x W_S^T` is its contribution to the `dim S` coordinates of `S`.
+Any part of the output that `W_S` maps to zero contributes nothing to `S`, and is not
+traced for `S`.
+- If the later head reads the firing directly, the columns of `W_S^T` are that head's
+  selected singular vectors, mapped back to the residual stream (with its frozen norm
+  scale). For the objective, `W_S^T` is a single column, the objective's direction.
+- If the output reaches `S` through MLPs or other firings' values, `W_S` is the
+  composition of the linear maps along the way. Several paths to `S` are *summed* in
+  the coordinates of `S`, never stacked, so `rank W_S <= dim S` at any depth.
+
+*From output to input.* `W_S` applies to what the firing writes at `d`. Pulling it
+back through the head's value circuit gives the matching directions at `s`:
 - `B_S = C M_S / s_ln1`, with `M_S = A W_V W_O W_S^T`, spans the inputs at `s` that
-  produce the part of the output that `S` reads. Components are selected for `S`
+  produce the part of the output that `S` reads (`C` is the centering of LayerNorm
+  models and `s_ln1` the firing's norm scale at `s`). Components are selected for `S`
   alone and are traced further only through `B_S`.
 - Each value edge has `for_signal` (`S`); two nodes can be joined by one value edge
   per signal. MLPs read by a firing for `S` are nodes with the reader path
