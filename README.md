@@ -40,9 +40,12 @@ Each step links to the section with the details.
 - **Signal.** A low-dimensional quantity that upstream components contribute to: the
   query side or the key side of one head firing (its coordinates along the few
   singular vectors ACC++ selects), or the objective.
-- **Reader.** Whatever uses a component's output: a head firing, an MLP or the
-  objective. It uses the output through a linear map, its *reader operator*, and only
-  the part that this map does not send to zero is traced upstream.
+- **Reader.** Whatever uses a component's output: the query, key or value side of a
+  head firing, an MLP, or the objective. It uses the output through a linear map, its
+  *reader operator*, and only the part that this map does not send to zero is traced
+  upstream. The query side, the key side and the objective are signals themselves. The
+  value side and MLPs pass content on, so their reader operator depends on the signal
+  they are being traced for.
 - **Flow.** The fraction of the objective that is routed through a node. The objective
   has flow 1, and each traced node divides its flow among its inputs.
 
@@ -73,9 +76,10 @@ The result is a NetworkX `MultiDiGraph` whose edges point from a component to wh
 reads it. The edge attribute `type` says which input it feeds: `"d"` query, `"s"` key,
 `"v"` value, `"m"` MLP input.
 
-Because step 6 is on, steps 3-5 run with tighter settings than the option classes'
-own defaults (for example, value inputs use `eps=0.02`, `k_max=40` instead of 0.1 and
-10). `prune=False` uses the option classes' defaults.
+Because step 6 is on, steps 3-5 select more components than they would with the option
+classes' own defaults, so that less of each traced quantity is left unexplained before
+pruning. For example, value inputs use `eps=0.02`, `k_max=40` instead of 0.1 and 10.
+`prune=False` uses the option classes' defaults.
 
 **Further reading.** [`CHANGELOG.md`](CHANGELOG.md) lists what changed in each version.
 Derivations and evaluations are in two reports in
@@ -663,7 +667,8 @@ Gp = tracer.trace_from_probe(cache, probe_direction, layer, end, idx_to_token, (
 
 **Method.**
 
-1. **Trace tightly.** The query/key greedy continues until each firing's
+1. **Trace more completely** (a "tight" trace: a smaller unexplained remainder, so more
+   components are selected). The query/key greedy continues until each firing's
    attention falls to `u + kappa (thresh - u)`, `u = 1/(d+1)` the uniform level
    (`kappa=0.2`; ACC++ is 1); value inputs with `eps=0.02`, `k_max=40`; MLP
    expansion with `eps=0.05`. The untraced remainder of each traced quantity is
